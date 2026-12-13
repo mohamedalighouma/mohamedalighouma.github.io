@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Ali Ghouma | DevOps and Kubernetes Engineer in Montpellier</title>
+<meta name="description" content="Montpellier-based DevOps engineer specializing in Kubernetes operations, GitOps deployments and AWS infrastructure.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162d40;font:16px/1.55 system-ui,sans-serif;background:#fafbf9}header{background:#102b3c;color:white;border-top:5px solid #61dfbd}
+.wrap,main{width:min(1060px,90%);margin:auto}.wrap{padding:52px 0;display:flex;align-items:center;justify-content:space-between;gap:32px}
+img{width:192px;height:192px;border-radius:50%;object-fit:cover;outline:1px solid #61dfbd;outline-offset:7px;margin:10px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;line-height:1.1;margin:10px 0}
+small,h2{font:bold 14px/1.5 monospace;letter-spacing:.11em;text-transform:uppercase}small{color:#75ebcd}
+.role{font-size:clamp(20px,3vw,28px);font-weight:500}.intro{max-width:660px;color:#d4e4eb;margin:16px 0 24px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:14px 21px}a{color:inherit;text-underline-offset:4px;overflow-wrap:anywhere}a:hover{color:#75ebcd}button{background:#75ebcd;color:#102b3c;border:none;padding:11px 16px;border-radius:6px;font:600 15px system-ui;cursor:pointer}button:hover{background:white}
+main{display:grid;grid-template-columns:2.2fr 1fr;gap:7%;padding:42px 0}h2{color:#006958;border-bottom:2px solid #9bcfc3;padding-bottom:10px;margin-bottom:20px}
+article+article{border-top:1px solid #d5dfdf;padding-top:21px;margin-top:21px}h3{font-size:21px;letter-spacing:-.02em}time{float:right;color:#456072;font:15px monospace;margin-top:7px}b{color:#146659}ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:5px}li::marker{color:#00846f}aside p{margin-bottom:17px}aside b{display:block}aside h2:not(:first-child){margin-top:32px}
+
+@media screen{
+html{scroll-padding-top:22px}
+body{background:#fff;color:#10243f}
+header{background:radial-gradient(ellipse at 80% 60%,#123b53,transparent 55%),#081a30;border:0}
+.top,.projects,footer{width:min(1060px,90%);margin:auto}
+.top,.links,.actions,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.top,footer{justify-content:space-between;padding:21px 0}
+.top{border-bottom:1px solid #ffffff24;font-size:14px;font-weight:600}
+a{text-decoration:none}a:hover{color:#067863;text-decoration:underline}header a:hover{color:#78efd4}
+.logo{font:bold 23px monospace;letter-spacing:-1px}.logo span,small{color:#73e8ce}
+.lang{border:1px solid #7790a4;padding:3px 9px;border-radius:6px}
+.wrap{padding:68px 0 78px;gap:28px}
+h1{font-size:clamp(38px,4.6vw,61px);margin:14px 0 8px}
+.role{font-weight:500;color:#86e9d2}
+.intro{max-width:570px;font-size:17px;margin:18px 0 28px}
+.actions{gap:12px}
+.btn{padding:12px 19px;border-radius:7px;font-size:15px;font-weight:600;border:1px solid #7790a4}
+.primary,.btn:hover{background:#78efd4;color:#082037!important;border-color:#78efd4;text-decoration:none}
+.primary:hover{background:white}
+figure{margin:0;flex:0 0 36%;position:relative;height:290px;display:grid;place-items:center;isolation:isolate;background:radial-gradient(#92d9ed45 1px,transparent 1px) center/18px 18px}
+figure:before,figure:after{content:"";position:absolute;width:262px;height:262px;border:1px dashed #94e5fd66;border-radius:50%;z-index:-1}
+figure:after{width:178px;height:178px;border:1px solid #72efd899;background:#78efd410}
+img{width:124px;height:124px;outline:2px solid #75ebcd;outline-offset:5px;margin:0}
+i{position:absolute;background:#12334b;border:1px solid #477086;border-radius:7px;font:14px monospace;padding:7px 12px;color:#a6f6e5}
+i:first-of-type{left:1%;top:12%}i:nth-of-type(2){right:8%;top:15%}i:nth-of-type(3){left:5%;bottom:16%}i:last-child{right:7%;bottom:12%}
+.band{background:#f1f6fa;padding:40px 0 46px}
+h2{border:0;padding:0;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project{background:white;padding:22px;border:1px solid #d5e0ea;border-radius:14px;display:flex;flex-direction:column}
+.project:hover,.project:focus-visible{border-color:#00846f;text-decoration:none;box-shadow:0 6px 20px #163d5512}
+em,.project span{font:13px/1.6 monospace;color:#006958}em{margin-bottom:14px}strong{float:right;font-size:20px;line-height:1}
+.project p{color:#435670;margin:10px 0 18px}.project span{margin-top:auto}
+main{padding:54px 0}article{padding-left:20px;border-left:3px solid #d8e6ed}article+article{border-top:0;padding-top:0;margin-top:30px}
+article:target,aside:target{border-color:#00846f;background:#effbf9;outline:8px solid #effbf9}
+li,aside p{color:#435670}
+footer{border-top:1px solid #ccd5e5;padding:30px 0 44px}footer a{text-decoration:underline}
+}
+@media screen and (max-width:900px){
+.grid{grid-template-columns:1fr}.wrap{padding:32px 0 38px;display:flex;flex-direction:column-reverse;align-items:start;gap:18px}
+figure{display:block;background:none}figure:before,figure:after,i{display:none}img{width:90px;height:90px;margin:7px}
+.top,.links{gap:13px}.top{font-size:13px}.intro{font-size:16px}.btn{padding:11px 13px;font-size:14px}
+main{display:block}aside{margin-top:32px}time{float:none;display:block;margin-bottom:6px}
+}
+@media screen and (max-width:540px){.skill{display:none}.links{gap:10px}.logo{font-size:18px}}
+@media print{.top,.band,figure,footer,.actions{display:none}}
+</style>
+<header><div class="top"><a class="logo" href="./">MAG<span>.</span></a><nav class="links"><a href="#missions">Projects</a><a href="#parcours">Experience</a><a class="skill" href="#skills">Skills</a><a href="#contact">Contact</a><a class="lang" href="./" hreflang="fr" lang="fr">FR</a></nav></div>
+<div class="wrap"><div>
+<small>Montpellier, France</small>
+<h1>Mohamed Ali Ghouma</h1>
+<p class="role">DevOps Engineer · Kubernetes &amp; AWS</p>
+<p class="intro">I automate software releases and operate Kubernetes clusters. On GridOS, I also provided third-line production support for network, access control and database incidents.</p>
+<div class="actions"><a class="btn primary" href="files/Mohamed-Ali-Ghouma-CV.pdf" download>Download CV (FR) ↓</a><a class="btn" href="mailto:ghouma.mohamed.ali@gmail.com">Email me ↗</a></div>
+</div><figure><img src="images/mohamed-ghouma.jpg" alt="Mohamed Ali Ghouma"><i>Kubernetes</i><i>AWS</i><i>GitOps</i><i>CI/CD</i></figure></div></header>
+<section class="band" id="missions"><div class="projects"><h2>Selected projects</h2><div class="grid">
+<a class="project" href="#job1"><em>01 / 2024 – 2026 <strong>↘</strong></em><h3>GE Vernova · GridOS</h3><p>I standardized GridOS deployments across multiple clusters using Helm charts and GitOps synchronization with Argo CD.</p><span>RKE2 / Helm / Argo CD</span></a>
+<a class="project" href="#job2"><em>02 / 2023 – 2024 <strong>↘</strong></em><h3>Air France · AWS Cloud</h3><p>I automated application delivery with Jenkins and CodePipeline, from artifact management to deployment on AWS.</p><span>Jenkins / CodeArtifact / AWS CDK</span></a>
+<a class="project" href="#job3"><em>03 / 2022 – 2023 <strong>↘</strong></em><h3>Opencell · Monitoring</h3><p>I set up metrics monitoring and centralized application logs with EFK to help teams track workloads on Kubernetes.</p><span>Prometheus / Grafana / EFK</span></a>
+</div></div></section>
+<main id="parcours"><section><h2>Work experience</h2>
+<article id="job1"><time>2024 – 2026</time><h3>GE Vernova · GridOS</h3>
+<b>DevOps / Kubernetes Engineer</b>
+<ul><li>Maintained and upgraded multiple RKE2 clusters with international teams.</li>
+<li>Standardized deployments across clusters using Helm charts and Argo CD.</li>
+<li>Diagnosed production incidents involving Istio routing, TLS certificates, RBAC permissions and PostgreSQL connections through Pgpool-II.</li></ul></article>
+<article id="job2"><time>2023 – 2024</time><h3>Capgemini · Air France</h3><b>DevOps / AWS Cloud Engineer</b>
+<ul><li>Automated releases with Jenkins and AWS CodePipeline and centralized artifacts in CodeArtifact.</li>
+<li>Containerized applications with Docker and defined AWS infrastructure using CloudFormation and AWS CDK.</li></ul></article>
+<article id="job3"><time>2020 – 2023</time><h3>Focus International</h3><b>DevOps Engineer</b>
+<ul><li>Automated deployments from development to production using Jenkins, Docker and Ansible. Integrated SonarQube quality checks.</li>
+<li>Deployed applications on Kubernetes with Helm and automated tests for Opencell (2022 – 2023).</li>
+<li>Set up monitoring with Prometheus and Grafana and centralized logs with EFK.</li></ul></article>
+<article id="job4"><time>2017 – 2018</time><h3>Linedata</h3><b>DevOps Engineer</b><ul><li>Automated regression tests and contributed to CI/CD pipelines and application monitoring.</li></ul></article>
+</section>
+<aside id="skills"><h2>Skills</h2>
+<p><b>Kubernetes and GitOps</b>RKE2, EKS, Helm, Argo CD, Docker, containerd</p>
+<p><b>Infrastructure and CI/CD</b>AWS, Terraform, Ansible, CloudFormation, CDK, Jenkins, GitLab CI, CodePipeline</p>
+<p><b>Networking and security</b>Istio, TLS, RBAC, Ingress, Network Policies</p>
+<p><b>Operations</b>Linux, Python, Bash, PostgreSQL, Prometheus, Grafana, EFK</p>
+<h2>Education</h2>
+<p><b>ENICarthage · 2017</b>Engineering degree in computer science (Bac+5)</p>
+<p><b>IPEIN · 2014</b>Preparatory program for engineering studies</p>
+<h2>Languages</h2><p>Fluent French · Professional English</p></aside></main>
+<footer id="contact"><div><h3>Let’s discuss your project</h3><a href="mailto:ghouma.mohamed.ali@gmail.com">ghouma.mohamed.ali@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/mohamed-ali-ghouma/">LinkedIn ↗</a><a href="https://github.com/mohamedalighouma/">GitHub ↗</a></div></footer>
+</html>
