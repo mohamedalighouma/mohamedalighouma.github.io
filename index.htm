@@ -17,18 +17,59 @@ article+article{border-top:1px solid #d5dfdf;padding-top:21px;margin-top:21px}h3
 @media screen and (max-width:800px){main{display:block}aside{margin-top:30px}.wrap{display:block;padding:28px 0}img{display:none}h1{clear:both}time{float:none;display:block;margin-bottom:5px}nav{font-size:14px}}
 @page{size:A4;margin:14mm}
 @media print{body{font:10.5pt/1.37 Arial;background:white}header,.intro,small{background:white;color:#162d40}header{border:0}.wrap,main{width:100%;padding:0}.wrap{display:block}img,button{display:none}h1{font-size:28pt;margin:4px 0}.role{font-size:15pt}.intro{margin:7px 0;max-width:none}main{display:block}h2,aside h2:not(:first-child){margin:14px 0 7px;padding:0;font-size:10pt}article+article{margin-top:9px;padding-top:7px}h3{font-size:12pt}time{font-size:10pt;margin:0}ul{margin-top:3px}li+li{margin:0}aside b{display:inline}aside b:after{content:" — "}aside p{margin:2px 0}}
+
+@media screen{
+body{background:#f8f9fc;color:#122347}
+header{background:#fff;color:inherit;border:0}
+.top,.projects,footer{width:min(1060px,90%);margin:auto}
+.top,.links,.actions,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.top,footer{justify-content:space-between;padding:21px 0}
+.top{border-bottom:1px solid #dfe4ef;font-size:14px;font-weight:600}
+a{text-decoration:none}a:hover{color:#2358d9;text-decoration:underline}
+.logo{font:bold 20px monospace;letter-spacing:-1px}.logo span,small,h2,b,li::marker{color:#2456cc}
+.wrap{padding:68px 0;gap:50px}
+h1{font-size:clamp(38px,4.7vw,64px);margin:14px 0 8px}
+.role{font-weight:600;color:#2456cc}
+.intro,li,aside p,.project p{color:#465574}
+.intro{max-width:575px;font-size:18px;margin:18px 0 28px}
+.actions{gap:12px}
+.btn{display:inline-block;padding:12px 19px;border-radius:8px;font-size:15px;font-weight:600;border:1px solid #bfcae0}
+.primary,.btn:hover{background:#204ec5;color:white;border-color:#204ec5;text-decoration:none}
+.primary:hover{background:#123590}
+figure{margin:0 12px 12px 0;flex:0 0 28%;position:relative;background:#2856cf;border-radius:50% 50% 14px 14px}
+img{display:block;width:100%;height:auto;aspect-ratio: .94;outline:none;border-radius:inherit;margin:0;transform:translate(-10px,-10px)}
+figcaption{position:absolute;bottom:15px;left:-32px;background:white;padding:9px 16px;box-shadow:0 5px 22px #12234720;border-radius:6px;font:600 14px monospace}
+.band{background:#112449;color:white;padding:42px 0 46px}
+h2{border:0;padding:0;margin-bottom:22px}
+.band h2{color:#a7c3ff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.project{border-top:1px solid #50638a;padding-top:16px}
+.project p{color:#d7e1f6;margin:10px 0 16px}
+.project span{font:14px/1.6 monospace;color:#93e5da}
+main{padding:54px 0}article+article{border-color:#dbe1ec}
+footer{border-top:1px solid #ccd5e5;padding:30px 0 44px}footer a{text-decoration:underline}
+}
+@media screen and (max-width:800px){
+.wrap{padding:32px 0 38px;display:flex;flex-direction:column-reverse;align-items:start;gap:18px}
+figure{width:98px;margin:0}img{transform:translate(-4px,-4px)}figcaption{left:110px;bottom:28px;white-space:nowrap;box-shadow:none;padding:0}
+.grid{grid-template-columns:1fr;gap:24px}.top,.links{gap:13px}.top{font-size:13px}.intro{font-size:16px}.btn{padding:11px 13px;font-size:14px}
+}
+@media print{.top,.band,figure,footer,.actions{display:none}}
 </style>
-<header><div class="wrap"><div>
-<small>Montpellier · France</small>
+<header><div class="top"><a class="logo" href="./">MAG<span>.</span></a><nav class="links"><a href="#missions">Missions</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav></div>
+<div class="wrap"><div>
+<small>DevOps · Cloud · GitOps</small>
 <h1>Mohamed Ali Ghouma</h1>
 <p class="role">Ingénieur DevOps · Kubernetes &amp; AWS</p>
-<p class="intro">J’exploite des clusters Kubernetes en production et j’automatise les déploiements avec Helm et Argo CD. Chez GE Vernova, j’ai aussi assuré le support de niveau 3 sur GridOS, du réseau aux bases de données.</p>
-<nav><button onclick="window.print()">Imprimer / Enregistrer en PDF</button>
-<a href="mailto:ghouma.mohamed.ali@gmail.com">ghouma.mohamed.ali@gmail.com</a>
-<a href="https://www.linkedin.com/in/mohamed-ali-ghouma/">LinkedIn</a>
-<a href="https://github.com/mohamedalighouma/">GitHub</a></nav>
-</div><img src="images/user-3.jpg" alt="Mohamed Ali Ghouma"></div></header>
-<main><section><h2>Expérience professionnelle</h2>
+<p class="intro">J’automatise les mises en production et j’exploite des clusters Kubernetes. Chez GE Vernova, j’ai travaillé sur GridOS, de la mise à niveau des clusters au diagnostic des incidents en production.</p>
+<div class="actions"><a class="btn primary" href="files/Mohamed-Ali-Ghouma-CV.pdf" download>Télécharger le CV ↓</a><a class="btn" href="mailto:ghouma.mohamed.ali@gmail.com">Me contacter ↗</a></div>
+</div><figure><img src="images/user-3.jpg" alt="Mohamed Ali Ghouma"><figcaption>Montpellier, France</figcaption></figure></div></header>
+<section class="band" id="missions"><div class="projects"><h2>Missions sélectionnées</h2><div class="grid">
+<div class="project"><h3>GE Vernova · GridOS</h3><p>Pour déployer GridOS sur plusieurs clusters, j’ai standardisé les configurations avec Helm et synchronisé les déploiements avec Argo CD.</p><span>RKE2 / Helm / Argo CD</span></div>
+<div class="project"><h3>Air France · Cloud AWS</h3><p>J’ai automatisé la livraison des applications avec Jenkins et CodePipeline, de la gestion des artefacts au déploiement sur AWS.</p><span>Jenkins / CodeArtifact / AWS CDK</span></div>
+<div class="project"><h3>Opencell · Observabilité</h3><p>Pour suivre les applications sur Kubernetes, j’ai mis en place la supervision des métriques et centralisé les journaux avec EFK.</p><span>Prometheus / Grafana / EFK</span></div>
+</div></div></section>
+<main id="parcours"><section><h2>Expérience professionnelle</h2>
 <article><time>2024 – 2026</time><h3>GE Vernova · GridOS</h3>
 <b>Ingénieur DevOps / Kubernetes</b>
 <ul><li>Assuré la maintenance et les mises à niveau de plusieurs clusters RKE2 avec des équipes internationales.</li>
@@ -52,4 +93,5 @@ article+article{border-top:1px solid #d5dfdf;padding-top:21px;margin-top:21px}h3
 <p><b>ENICarthage · 2017</b>Diplôme national d’ingénieur en informatique (Bac+5)</p>
 <p><b>IPEIN · 2014</b>Cycle préparatoire aux études d’ingénieur</p>
 <h2>Langues</h2><p>Français courant · Anglais professionnel</p></aside></main>
+<footer id="contact"><div><h3>Parlons de votre projet</h3><a href="mailto:ghouma.mohamed.ali@gmail.com">ghouma.mohamed.ali@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/mohamed-ali-ghouma/">LinkedIn ↗</a><a href="https://github.com/mohamedalighouma/">GitHub ↗</a></div></footer>
 </html>
