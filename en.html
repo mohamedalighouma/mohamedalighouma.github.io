@@ -60,43 +60,26 @@ main{display:block}aside{margin-top:32px}time{float:none;display:block;margin-bo
 }
 @media screen and (max-width:540px){.skill{display:none}.links{gap:10px}.logo{font-size:18px}}
 @media print{.top,.band,figure,footer,.actions{display:none}}
-</style>
-<header><div class="top"><a class="logo" href="./">MAG<span>.</span></a><nav class="links"><a href="#missions">Projects</a><a href="#parcours">Experience</a><a class="skill" href="#skills">Skills</a><a href="#contact">Contact</a><a class="lang" href="./" hreflang="fr" lang="fr">FR</a></nav></div>
+#documents{width:min(1060px,90%);margin:0 auto 34px;padding-top:30px}.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,184px),1fr));gap:14px}.files a{color:#103044;border-top:3px solid #148272;padding:17px 12px;background:#edf6f4;font-weight:650}.files small{display:block;color:#07695e;margin-top:8px;font:14px monospace}.files a:hover{background:#d7ede8}article p{margin:12px 0}article a{color:#006958;text-decoration:underline}details{margin-top:15px}summary{cursor:pointer;color:#006958;font-weight:650}article time{float:none;display:block;margin-bottom:6px}footer{overflow-wrap:anywhere}main>*{min-width:0}@media(max-width:900px){main{gap:28px}.wrap{gap:16px}}@media print{#documents{display:none}}</style>
+<header><div class="top"><a class="logo" href="./">MAG<span>.</span></a><nav class="links"><a href="#missions">Projects</a><a href="#parcours">Experience</a><a class="skill" href="#skills">Skills</a><a href="#documents">Documents</a><a href="#contact">Contact</a><a class="lang" href="./" hreflang="fr" lang="fr">FR</a></nav></div>
 <div class="wrap"><div>
-<small>Montpellier, France</small>
+<small>Montpellier · Available immediately across France</small>
 <h1>Mohamed Ali Ghouma</h1>
-<p class="role">DevOps Engineer · Kubernetes &amp; AWS</p>
-<p class="intro">I automate software releases and operate Kubernetes clusters. On GridOS, I also provided third-line production support for network, access control and database incidents.</p>
-<div class="actions"><a class="btn primary" href="files/Mohamed-Ali-Ghouma-CV.pdf" download>Download CV (FR) ↓</a><a class="btn" href="mailto:ghouma.mohamed.ali@gmail.com">Email me ↗</a></div>
+<p class="role">Senior DevOps Engineer · Kubernetes &amp; AWS</p>
+<p class="intro">I have over eight years of DevOps experience. I build and run Kubernetes platforms on site and on AWS, advise delivery leads on technical risks and prepare customer teams to operate their own installations.</p>
+<div class="actions"><a class="btn primary" href="files/Mohamed-Ali-Ghouma-CV.pdf" download>Download CV (FR) ↓</a><a class="btn" href="#documents">Portfolio files</a><a class="btn" href="mailto:ghouma.mohamed.ali@gmail.com">Email me ↗</a></div>
 </div><figure><img src="images/mohamed-ghouma.jpg" alt="Mohamed Ali Ghouma"><i>Kubernetes</i><i>AWS</i><i>GitOps</i><i>CI/CD</i></figure></div></header>
 <section class="band" id="missions"><div class="projects"><h2>Selected projects</h2><div class="grid">
-<a class="project" href="#job1"><em>01 / 2024 – 2026 <strong>↘</strong></em><h3>GE Vernova · GridOS</h3><p>I standardized GridOS deployments across multiple clusters using Helm charts and GitOps synchronization with Argo CD.</p><span>RKE2 / Helm / Argo CD</span></a>
-<a class="project" href="#job2"><em>02 / 2023 – 2024 <strong>↘</strong></em><h3>Air France · AWS Cloud</h3><p>I automated application delivery with Jenkins and CodePipeline, from artifact management to deployment on AWS.</p><span>Jenkins / CodeArtifact / AWS CDK</span></a>
-<a class="project" href="#job3"><em>03 / 2022 – 2023 <strong>↘</strong></em><h3>Opencell · Monitoring</h3><p>I set up metrics monitoring and centralized application logs with EFK to help teams track workloads on Kubernetes.</p><span>Prometheus / Grafana / EFK</span></a>
-</div></div></section>
+<a class="project" href="#job1"><em>5 RKE2 clusters <strong>↘</strong></em><h3>GE Vernova · GridOS</h3><p>I built the reference platform for over 150 services that the customer needs to reproduce in Canada.</p><span>Kubernetes / Helm / Argo CD</span></a><a class="project" href="#job2"><em>DevOps Lead <strong>↘</strong></em><h3>Capgemini · Air France</h3><p>I led AWS and CI/CD improvements for an aircraft maintenance application using big data and machine learning.</p><span>Amazon EKS / Terraform / CI/CD</span></a><a class="project" href="#job3"><em>5 web products <strong>↘</strong></em><h3>Focus Corporation</h3><p>As the first DevOps engineer at Focus, I created a shared delivery pipeline across four environments.</p><span>Jenkins / Ansible / Kubernetes</span></a></div></div></section>
 <main id="parcours"><section><h2>Work experience</h2>
-<article id="job1"><time>2024 – 2026</time><h3>GE Vernova · GridOS</h3>
-<b>DevOps / Kubernetes Engineer</b>
-<ul><li>Maintained and upgraded multiple RKE2 clusters with international teams.</li>
-<li>Standardized deployments across clusters using Helm charts and Argo CD.</li>
-<li>Diagnosed production incidents involving Istio routing, TLS certificates, RBAC permissions and PostgreSQL connections through Pgpool-II.</li></ul></article>
-<article id="job2"><time>2023 – 2024</time><h3>Capgemini · Air France</h3><b>DevOps / AWS Cloud Engineer</b>
-<ul><li>Automated releases with Jenkins and AWS CodePipeline and centralized artifacts in CodeArtifact.</li>
-<li>Containerized applications with Docker and defined AWS infrastructure using CloudFormation and AWS CDK.</li></ul></article>
-<article id="job3"><time>2020 – 2023</time><h3>Focus International</h3><b>DevOps Engineer</b>
-<ul><li>Automated deployments from development to production using Jenkins, Docker and Ansible. Integrated SonarQube quality checks.</li>
-<li>Deployed applications on Kubernetes with Helm and automated tests for Opencell (2022 – 2023).</li>
-<li>Set up monitoring with Prometheus and Grafana and centralized logs with EFK.</li></ul></article>
-<article id="job4"><time>2017 – 2018</time><h3>Linedata</h3><b>DevOps Engineer</b><ul><li>Automated regression tests and contributed to CI/CD pipelines and application monitoring.</li></ul></article>
-</section>
-<aside id="skills"><h2>Skills</h2>
+<article id="job1"><time>Since December 2024</time><h3>GE Vernova · GridOS</h3><b>DevOps Engineer</b><p>I worked with architects to move from one cluster to five, separating IT and industrial networks. We defined service placement, permitted traffic and encryption.</p><p>I prepared Linux hosts, installed RKE2 and integrated GridOS applications with the DevOps platform. I automate deployments with Helm and Argo CD and write installation and operations guides.</p><p>As a technical point of contact in a programme with over 120 contributors, I coordinate third-line support across France, India, the US, Brazil and data centres in Canada and India. I advise managers on release risks and priorities.</p><details><summary>Technical example · 5,000 simulated devices</summary><p>I deployed simulators using Bash and Helm. During import tests, I compared MQTT traffic, application logs and service availability to isolate communication issues.</p></details></article><article id="job2"><time>June 2023 – December 2024</time><h3>Capgemini · Air France</h3><b>DevOps Lead</b><p>I defined release checks with cloud architects, developers and operations engineers. I built an Amazon EKS cluster using Terraform and automated AWS infrastructure using CloudFormation and AWS CDK in Python.</p><p>I containerised Spring Boot and React components and improved Jenkins CI/CD pipelines. I traced failed releases from SonarQube checks and artifact publication through to Kubernetes startup.</p></article><article id="job3"><time>2018 – May 2023</time><h3>Focus Corporation</h3><b>DevOps Engineer</b><p>At Focus International, from August 2018 to December 2022, I configured over 55 Jenkins jobs for five Java, .NET and Angular products. I automated provisioning for Kubernetes and Docker Swarm using Ansible.</p><p>I trained developers and QA teams, mentored interns and shared Scrum Master duties.</p><p>At OpenCell in 2022 and 2023, I deployed GitLab with Helm and modernised Java pipelines on AWS and OVH. I set up monitoring and logging with Prometheus, Grafana and EFK.</p></article><article id="job4"><time>2018</time><h3>Linedata</h3><b>Engineering degree project</b><p>I built a CI/CD pipeline for a Java EE application with Jenkins and Docker, automated tests with JUnit, Selenium and JMeter and monitored services with Prometheus and Grafana. Earlier DevOps internships included Infor in 2017 and Talan Tunisia in 2016.</p></article><article id="job5"><time>2026</time><h3>CareerOps AI</h3><b>Personal project</b><p>I am building a job monitoring tool. The local prototype uses FastAPI, PostgreSQL and DuckDB with Docker Compose. I designed a second version with RKE2, RabbitMQ and GitOps. Deployment is still planned.</p><p><a href="https://github.com/mohamedalighouma/careerops-ai">CareerOps AI ↗ GitHub</a></p></article></section><aside id="skills"><h2>Skills</h2>
 <p><b>Kubernetes and GitOps</b>RKE2, EKS, Helm, Argo CD, Docker, containerd</p>
 <p><b>Infrastructure and CI/CD</b>AWS, Terraform, Ansible, CloudFormation, CDK, Jenkins, GitLab CI, CodePipeline</p>
 <p><b>Networking and security</b>Istio, TLS, RBAC, Ingress, Network Policies</p>
 <p><b>Operations</b>Linux, Python, Bash, PostgreSQL, Prometheus, Grafana, EFK</p>
 <h2>Education</h2>
-<p><b>ENICarthage · 2017</b>Engineering degree in computer science (Bac+5)</p>
-<p><b>IPEIN · 2014</b>Preparatory program for engineering studies</p>
-<h2>Languages</h2><p>Fluent French · Professional English</p></aside></main>
-<footer id="contact"><div><h3>Let’s discuss your project</h3><a href="mailto:ghouma.mohamed.ali@gmail.com">ghouma.mohamed.ali@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/mohamed-ali-ghouma/">LinkedIn ↗</a><a href="https://github.com/mohamedalighouma/">GitHub ↗</a></div></footer>
+<p><b>ENICarthage · 2018</b>Engineering degree in computer science (Bac+5)</p>
+<p><b>IPEIN</b>Preparatory program for engineering studies</p>
+<h2>Languages</h2><p>Fluent French · Professional English · Native Arabic</p><h2>Location</h2><p>Based in Montpellier with accommodation in Paris and Lyon. Available on site, hybrid or remotely.</p></aside></main>
+<section id="documents"><h2>Documents in French</h2><div class="files"><a href="files/Mohamed-Ali-Ghouma-CV.pdf">CV<small>PDF · 2 pages ↗</small></a><a href="files/Dossier-Competences.pdf">Technical portfolio<small>PDF · 19 pages ↗</small></a><a href="files/CV-Visuel.pdf">Visual CV<small>PDF · 7 pages ↗</small></a><a href="files/Presentation.pdf">Presentation<small>PDF · 8 slides ↗</small></a><a href="files/Profil.png">Profile<small>PNG ↗</small></a></div></section><footer id="contact"><div><h3>Let’s discuss your project</h3><a href="mailto:ghouma.mohamed.ali@gmail.com">ghouma.mohamed.ali@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/mohamed-ali-g/">LinkedIn ↗</a><a href="https://github.com/mohamedalighouma/">GitHub ↗</a></div></footer>
 </html>
