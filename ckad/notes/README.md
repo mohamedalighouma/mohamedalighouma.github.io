@@ -1,5 +1,7 @@
 # CKAD study notes
 
+[Study with flashcards](https://mohamedalighouma.github.io/ckad/cards/) · [Browse five paths](patterns.md)
+
 [162 practice exercises](practice.md) · [944 revision cards](patterns.md) · [Orbit Lab](https://mohamedalighouma.github.io/ckad/#library)
 
 Try a task first. Expand **Show solution** to compare commands and check the result. Use a disposable namespace in a practice cluster.

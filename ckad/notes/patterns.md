@@ -1,10 +1,57 @@
-[← Study index](README.md)
+# CKAD revision cards
 
-# Revision cards
+[Start a five-card session](https://mohamedalighouma.github.io/ckad/cards/) · [Find a card by ID](exercises/cards.md) · [PDF page finder](exercises/pages.md)
 
-[Practice by topic](practice.md) · [Find the exercise for a card](exercises/cards.md)
+**162 questions · 15 topics · 944 source cards**  
 
-944 entries from the 275-page collection. The source starts at 0, repeats 22–24 and skips 201–220, 601–620 and 681–700. Original claims and estimates are preserved for reference.
+Pick a topic, try the question and open **Show solution**. Repeated notes sit under the same question. The interactive deck saves review dates and bookmarks in your browser.
+
+## Start here
+
+| Topic | Questions | Source cards | Practice |
+|---|---:|---:|---|
+| [Workflow and kubectl](exercises/workflow.md) | 22 | 167 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#workflow) |
+| [Pod design and rollouts](exercises/pod-design.md) | 10 | 36 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#pod-design) |
+| [Jobs and CronJobs](exercises/jobs.md) | 7 | 33 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#jobs) |
+
+## Run applications
+
+| Topic | Questions | Source cards | Practice |
+|---|---:|---:|---|
+| [Configuration and Secrets](exercises/configuration.md) | 13 | 46 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#configuration) |
+| [Volumes and storage](exercises/storage.md) | 10 | 61 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#storage) |
+| [Multi-container Pods](exercises/containers.md) | 7 | 55 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#containers) |
+| [StatefulSets and DaemonSets](exercises/stateful.md) | 5 | 20 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#stateful) |
+
+## Connect workloads
+
+| Topic | Questions | Source cards | Practice |
+|---|---:|---:|---|
+| [Services and DNS](exercises/services.md) | 11 | 85 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#services) |
+| [Ingress and policy](exercises/networking.md) | 14 | 79 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#networking) |
+| [Probes and availability](exercises/probes.md) | 9 | 80 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#probes) |
+
+## Diagnose failures
+
+| Topic | Questions | Source cards | Practice |
+|---|---:|---:|---|
+| [Pod diagnosis](exercises/diagnosis.md) | 13 | 102 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#diagnosis) |
+| [Scheduling and resources](exercises/scheduling.md) | 17 | 61 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#scheduling) |
+
+## Secure and package
+
+| Topic | Questions | Source cards | Practice |
+|---|---:|---:|---|
+| [Permissions and identity](exercises/rbac.md) | 8 | 48 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#rbac) |
+| [Security contexts](exercises/security.md) | 5 | 28 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#security) |
+| [Helm and Kustomize](exercises/packaging.md) | 11 | 43 | [Open deck](https://mohamedalighouma.github.io/ckad/cards/#packaging) |
+
+## Original collection
+
+<details>
+<summary>Browse the 47 original groups in PDF order</summary>
+
+The 275-page collection contains 944 entries. The source starts at 0, repeats 22–24 and skips 201–220, 601–620 and 681–700. Original claims and estimates are preserved for reference.
 
 - [Exam priorities](cards-01.md) · 21 cards
 - [Traffic and environment checks](cards-02.md) · 23 cards
@@ -53,3 +100,5 @@
 - [Health checks](cards-48.md) · 20 cards
 - [StatefulSets](cards-49.md) · 20 cards
 - [Security contexts](cards-50.md) · 20 cards
+
+</details>

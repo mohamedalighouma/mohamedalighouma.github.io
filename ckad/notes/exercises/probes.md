@@ -2,6 +2,8 @@
 
 # Probes and availability
 
+[Connect workloads · Practice this topic](https://mohamedalighouma.github.io/ckad/cards/#probes) · [All study paths](../patterns.md)
+
 - [A Pod is Running but receives no Service traffic. Prove whether readiness is the cause.](#exercise-1)
 - [Choose probes for dependency outages, a deadlock and a slow boot.](#exercise-2)
 - [Configure HTTP readiness for an app listening on 8080.](#exercise-3)
@@ -13,6 +15,8 @@
 - [Check whether a non-HTTP server accepts TCP connections.](#exercise-9)
 
 ## Exercise 1
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-1)
 
 **A Pod is Running but receives no Service traffic. Prove whether readiness is the cause.**
 
@@ -31,13 +35,36 @@ kubectl get endpointslice -l kubernetes.io/service-name=web -o yaml
 <details>
 <summary>Related notes</summary>
 
-[C005](../cards-01.md#card-5) · [C068](../cards-04.md#card-4) · [C117](../cards-06.md#card-13) · [C189](../cards-10.md#card-5) · [C208](../cards-12.md#card-4) · [C229](../cards-13.md#card-5) · [C300](../cards-16.md#card-16) · [C327](../cards-18.md#card-3) · [C345](../cards-19.md#card-1) · [C410](../cards-22.md#card-6) · [C487](../cards-26.md#card-3) · [C605](../cards-33.md#card-1) · [C611](../cards-33.md#card-7) · [C612](../cards-33.md#card-8) · [C623](../cards-33.md#card-19) · [C696](../cards-38.md#card-12) · [C886](../cards-48.md#card-2) · [C896](../cards-48.md#card-12) · [C897](../cards-48.md#card-13) · [C902](../cards-48.md#card-18) · [PDF 00 · p. 569](../source-00-9.md#page-569) · [PDF 00 · p. 315](../source-00-5.md#page-315) · [PDF 00 · p. 123](../source-00-2.md#page-123) · [PDF 00 · p. 138](../source-00-3.md#page-138)
+- [C005 · POD RUNNING BUT APP STILL BROKEN](../cards-01.md#card-5)
+- [C068 · POD READY = FALSE](../cards-04.md#card-4)
+- [C117 · IF YOU SEE “Running” BUT APP FAILS](../cards-06.md#card-13)
+- [C189 · POD RUNNING BUT NOT READY](../cards-10.md#card-5)
+- [C208 · IF POD STATUS = Running BUT APP FAILS](../cards-12.md#card-4)
+- [C229 · THE “READY IS MORE IMPORTANT THAN RUNNING” RULE](../cards-13.md#card-5)
+- [C300 · FORGETTING READINESS](../cards-16.md#card-16)
+- [C327 · POD = Running BUT SERVICE FAILS](../cards-18.md#card-3)
+- [C345 · THE “RUNNING POD” TRAP](../cards-19.md#card-1)
+- [C410 · TRUSTING “RUNNING”](../cards-22.md#card-6)
+- [C487 · POD RUNNING BUT NOT READY](../cards-26.md#card-3)
+- [C605 · READINESS PROBE = TRAFFIC CONTROL](../cards-33.md#card-1)
+- [C611 · THE BIGGEST READINESS LESSON](../cards-33.md#card-7)
+- [C612 · READINESS + ENDPOINTS CONNECTION](../cards-33.md#card-8)
+- [C623 · READINESS CAN CREATE “INVISIBLE FAILURE”](../cards-33.md#card-19)
+- [C696 · Running DOES NOT MEAN HEALTHY](../cards-38.md#card-12)
+- [C886 · READINESS PROBE](../cards-48.md#card-2)
+- [C896 · SUCCESSFUL READINESS FLOW](../cards-48.md#card-12)
+- [C897 · READINESS FAILURE SYMPTOMS](../cards-48.md#card-13)
+- [C902 · PROBES + SERVICES RELATIONSHIP](../cards-48.md#card-18)
+
+[PDF 00 · p. 569](../source-00-9.md#page-569) · [PDF 00 · p. 315](../source-00-5.md#page-315) · [PDF 00 · p. 123](../source-00-2.md#page-123) · [PDF 00 · p. 138](../source-00-3.md#page-138)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 2
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-2)
 
 **Choose probes for dependency outages, a deadlock and a slow boot.**
 
@@ -51,13 +78,22 @@ Readiness gates traffic. Liveness can restart a stuck container. Startup suppres
 <details>
 <summary>Related notes</summary>
 
-[C097](../cards-05.md#card-13) · [C497](../cards-26.md#card-13) · [C624](../cards-33.md#card-20) · [C698](../cards-38.md#card-14) · [C885](../cards-48.md#card-1) · [C904](../cards-48.md#card-20) · [PDF 00 · p. 314](../source-00-5.md#page-314) · [PDF 00 · p. 172](../source-00-3.md#page-172) · [PDF 00 · p. 236](../source-00-4.md#page-236) · [PDF 00 · p. 269](../source-00-5.md#page-269)
+- [C097 · READINESS VS LIVENESS CONFUSION](../cards-05.md#card-13)
+- [C497 · READINESS/LIVENESS CONFUSION](../cards-26.md#card-13)
+- [C624 · THE BIGGEST PROBE SECRET](../cards-33.md#card-20)
+- [C698 · READINESS VS CRASHLOOPS](../cards-38.md#card-14)
+- [C885 · PROBES = HEALTH CHECKS](../cards-48.md#card-1)
+- [C904 · THE BIGGEST PROBE SECRET](../cards-48.md#card-20)
+
+[PDF 00 · p. 314](../source-00-5.md#page-314) · [PDF 00 · p. 172](../source-00-3.md#page-172) · [PDF 00 · p. 236](../source-00-4.md#page-236) · [PDF 00 · p. 269](../source-00-5.md#page-269)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 3
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-3)
 
 **Configure HTTP readiness for an app listening on 8080.**
 
@@ -78,13 +114,23 @@ readinessProbe:
 <details>
 <summary>Related notes</summary>
 
-[C163](../cards-08.md#card-19) · [C251](../cards-14.md#card-7) · [C369](../cards-20.md#card-5) · [C469](../cards-25.md#card-5) · [C555](../cards-29.md#card-11) · [C608](../cards-33.md#card-4) · [C890](../cards-48.md#card-6) · [PDF 00 · p. 138](../source-00-3.md#page-138) · [PDF 00 · p. 139](../source-00-3.md#page-139) · [PDF 00 · p. 158](../source-00-3.md#page-158) · [PDF 00 · p. 194](../source-00-3.md#page-194)
+- [C163 · “CONFIGURE A READINESS PROBE”](../cards-08.md#card-19)
+- [C251 · “CREATE READINESS PROBE”](../cards-14.md#card-7)
+- [C369 · THE “READINESS PROBE” PATTERN](../cards-20.md#card-5)
+- [C469 · “FIX READINESS PROBE”](../cards-25.md#card-5)
+- [C555 · READINESS PROBE PATTERN](../cards-29.md#card-11)
+- [C608 · READINESS PROBE PATTERN](../cards-33.md#card-4)
+- [C890 · HTTP PROBE PATTERN](../cards-48.md#card-6)
+
+[PDF 00 · p. 138](../source-00-3.md#page-138) · [PDF 00 · p. 139](../source-00-3.md#page-139) · [PDF 00 · p. 158](../source-00-3.md#page-158) · [PDF 00 · p. 194](../source-00-3.md#page-194)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 4
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-4)
 
 **Restart a wedged process after three consecutive failed health checks.**
 
@@ -105,13 +151,23 @@ livenessProbe:
 <details>
 <summary>Related notes</summary>
 
-[C252](../cards-14.md#card-8) · [C370](../cards-20.md#card-6) · [C470](../cards-25.md#card-6) · [C556](../cards-29.md#card-12) · [C606](../cards-33.md#card-2) · [C609](../cards-33.md#card-5) · [C887](../cards-48.md#card-3) · [PDF 00 · p. 140](../source-00-3.md#page-140) · [PDF 00 · p. 185](../source-00-3.md#page-185) · [PDF 00 · p. 195](../source-00-3.md#page-195) · [PDF 00 · p. 269](../source-00-5.md#page-269)
+- [C252 · “CREATE LIVENESS PROBE”](../cards-14.md#card-8)
+- [C370 · THE “LIVENESS PROBE” PATTERN](../cards-20.md#card-6)
+- [C470 · “FIX LIVENESS PROBE”](../cards-25.md#card-6)
+- [C556 · LIVENESS PROBE PATTERN](../cards-29.md#card-12)
+- [C606 · LIVENESS PROBE = RESTART CONTROL](../cards-33.md#card-2)
+- [C609 · LIVENESS PROBE PATTERN](../cards-33.md#card-5)
+- [C887 · LIVENESS PROBE](../cards-48.md#card-3)
+
+[PDF 00 · p. 140](../source-00-3.md#page-140) · [PDF 00 · p. 185](../source-00-3.md#page-185) · [PDF 00 · p. 195](../source-00-3.md#page-195) · [PDF 00 · p. 269](../source-00-5.md#page-269)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 5
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-5)
 
 **Allow roughly two minutes for startup without weakening steady-state liveness.**
 
@@ -132,13 +188,21 @@ startupProbe:
 <details>
 <summary>Related notes</summary>
 
-[C076](../cards-04.md#card-12) · [C098](../cards-05.md#card-14) · [C607](../cards-33.md#card-3) · [C888](../cards-48.md#card-4) · [C899](../cards-48.md#card-15) · [PDF 00 · p. 219](../source-00-4.md#page-219) · [PDF 00 · p. 220](../source-00-4.md#page-220) · [PDF 00 · p. 237](../source-00-4.md#page-237) · [PDF 00 · p. 315](../source-00-5.md#page-315)
+- [C076 · STARTUPPROBE QUESTIONS](../cards-04.md#card-12)
+- [C098 · STARTUPPROBE SAVES EVERYTHING](../cards-05.md#card-14)
+- [C607 · STARTUP PROBE = SLOW APP PROTECTION](../cards-33.md#card-3)
+- [C888 · STARTUP PROBE](../cards-48.md#card-4)
+- [C899 · STARTUP PROBE SAVES APPS](../cards-48.md#card-15)
+
+[PDF 00 · p. 219](../source-00-4.md#page-219) · [PDF 00 · p. 220](../source-00-4.md#page-220) · [PDF 00 · p. 237](../source-00-4.md#page-237) · [PDF 00 · p. 315](../source-00-5.md#page-315)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 6
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-6)
 
 **A probe reports a 404 or refusal. Test the configured path and port.**
 
@@ -158,13 +222,32 @@ kubectl exec client -- wget -S -O- http://10.0.0.12:8080/ready
 <details>
 <summary>Related notes</summary>
 
-[C075](../cards-04.md#card-11) · [C099](../cards-05.md#card-15) · [C145](../cards-08.md#card-1) · [C186](../cards-10.md#card-2) · [C290](../cards-16.md#card-6) · [C291](../cards-16.md#card-7) · [C334](../cards-18.md#card-10) · [C390](../cards-21.md#card-6) · [C452](../cards-24.md#card-8) · [C610](../cards-33.md#card-6) · [C620](../cards-33.md#card-16) · [C621](../cards-33.md#card-17) · [C889](../cards-48.md#card-5) · [C900](../cards-48.md#card-16) · [C901](../cards-48.md#card-17) · [C903](../cards-48.md#card-19) · [PDF 00 · p. 67](../source-00-2.md#page-67) · [PDF 00 · p. 117](../source-00-2.md#page-117) · [PDF 00 · p. 139](../source-00-3.md#page-139) · [PDF 00 · p. 219](../source-00-4.md#page-219)
+- [C075 · PROBE CONFIGURATION TRAPS](../cards-04.md#card-11)
+- [C099 · PROBE PATH TRAPS](../cards-05.md#card-15)
+- [C145 · THE “PROBE BROKEN” REFLEX](../cards-08.md#card-1)
+- [C186 · READINESS PROBE WRONG PATH](../cards-10.md#card-2)
+- [C290 · WRONG PATH IN PROBE](../cards-16.md#card-6)
+- [C291 · WRONG PORT IN PROBE](../cards-16.md#card-7)
+- [C334 · PROBE FAILED](../cards-18.md#card-10)
+- [C390 · PROBE DEBUG FLOW](../cards-21.md#card-6)
+- [C452 · THE GRADER CHECKS PROBES](../cards-24.md#card-8)
+- [C610 · PROBE DEBUG FLOW](../cards-33.md#card-6)
+- [C620 · MANUAL PROBE TESTING](../cards-33.md#card-16)
+- [C621 · PROBE DEBUGGING INSIDE CONTAINER](../cards-33.md#card-17)
+- [C889 · MOST IMPORTANT PROBE DEBUG COMMAND](../cards-48.md#card-5)
+- [C900 · FAST PROBE DEBUG FLOW](../cards-48.md#card-16)
+- [C901 · CURL INSIDE CONTAINER](../cards-48.md#card-17)
+- [C903 · MOST COMMON PROBE EXAM TRAPS](../cards-48.md#card-19)
+
+[PDF 00 · p. 67](../source-00-2.md#page-67) · [PDF 00 · p. 117](../source-00-2.md#page-117) · [PDF 00 · p. 139](../source-00-3.md#page-139) · [PDF 00 · p. 219](../source-00-4.md#page-219)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 7
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-7)
 
 **A healthy but slow application restarts during peaks. Which probe timing fields should change?**
 
@@ -182,13 +265,30 @@ kubectl explain pod.spec.containers.livenessProbe
 <details>
 <summary>Related notes</summary>
 
-[C035](../cards-02.md#card-14) · [C187](../cards-10.md#card-3) · [C302](../cards-16.md#card-18) · [C354](../cards-19.md#card-10) · [C616](../cards-33.md#card-12) · [C617](../cards-33.md#card-13) · [C618](../cards-33.md#card-14) · [C619](../cards-33.md#card-15) · [C622](../cards-33.md#card-18) · [C690](../cards-38.md#card-6) · [C893](../cards-48.md#card-9) · [C894](../cards-48.md#card-10) · [C895](../cards-48.md#card-11) · [C898](../cards-48.md#card-14) · [PDF 00 · p. 172](../source-00-3.md#page-172) · [PDF 00 · p. 185](../source-00-3.md#page-185) · [PDF 00 · p. 219](../source-00-4.md#page-219) · [PDF 00 · p. 237](../source-00-4.md#page-237)
+- [C035 · LIVENESS PROBE KILLS HEALTHY APP](../cards-02.md#card-14)
+- [C187 · LIVENESS PROBE TOO AGGRESSIVE](../cards-10.md#card-3)
+- [C302 · FORGETTING initialDelaySeconds](../cards-16.md#card-18)
+- [C354 · THE “PROBE KILLS HEALTHY APP” TRAP](../cards-19.md#card-10)
+- [C616 · INITIAL DELAY SECONDS](../cards-33.md#card-12)
+- [C617 · PERIOD SECONDS](../cards-33.md#card-13)
+- [C618 · TIMEOUT SECONDS](../cards-33.md#card-14)
+- [C619 · FAILURE THRESHOLD](../cards-33.md#card-15)
+- [C622 · LIVENESS CAN CREATE CRASHLOOPBACKOFF](../cards-33.md#card-18)
+- [C690 · MOST COMMON CAUSE #3](../cards-38.md#card-6)
+- [C893 · INITIALDELAYSECONDS](../cards-48.md#card-9)
+- [C894 · PERIODSECONDS](../cards-48.md#card-10)
+- [C895 · FAILURETHRESHOLD](../cards-48.md#card-11)
+- [C898 · LIVENESS FAILURE SYMPTOMS](../cards-48.md#card-14)
+
+[PDF 00 · p. 172](../source-00-3.md#page-172) · [PDF 00 · p. 185](../source-00-3.md#page-185) · [PDF 00 · p. 219](../source-00-4.md#page-219) · [PDF 00 · p. 237](../source-00-4.md#page-237)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 8
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-8)
 
 **Test readiness using the presence of a file inside the container.**
 
@@ -208,13 +308,19 @@ readinessProbe:
 <details>
 <summary>Related notes</summary>
 
-[C613](../cards-33.md#card-9) · [C614](../cards-33.md#card-10) · [C892](../cards-48.md#card-8) · [PDF 00 · p. 589](../source-00-10.md#page-589) · [PDF 00 · p. 752](../source-00-12.md#page-752)
+- [C613 · COMMON PROBE TYPES](../cards-33.md#card-9)
+- [C614 · EXEC PROBE PATTERN](../cards-33.md#card-10)
+- [C892 · EXEC PROBES](../cards-48.md#card-8)
+
+[PDF 00 · p. 589](../source-00-10.md#page-589) · [PDF 00 · p. 752](../source-00-12.md#page-752)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
 ## Exercise 9
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#probes-9)
 
 **Check whether a non-HTTP server accepts TCP connections.**
 
@@ -233,10 +339,13 @@ readinessProbe:
 <details>
 <summary>Related notes</summary>
 
-[C615](../cards-33.md#card-11) · [C891](../cards-48.md#card-7) · [PDF 00 · p. 590](../source-00-10.md#page-590) · [PDF 00 · p. 751](../source-00-12.md#page-751)
+- [C615 · TCP PROBE PATTERN](../cards-33.md#card-11)
+- [C891 · TCP PROBES](../cards-48.md#card-7)
+
+[PDF 00 · p. 590](../source-00-10.md#page-590) · [PDF 00 · p. 751](../source-00-12.md#page-751)
 
 </details>
 
 [Back to questions](#probes-and-availability)
 
-[Next topic →](configuration.md)
+[Choose another topic](../patterns.md)

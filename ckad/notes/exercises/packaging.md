@@ -2,6 +2,8 @@
 
 # Helm and Kustomize
 
+[Secure and package · Practice this topic](https://mohamedalighouma.github.io/ckad/cards/#packaging) · [All study paths](../patterns.md)
+
 - [Install a local chart as release demo in dev and locate it across namespaces.](#exercise-1)
 - [A chart cannot be found. Separate a missing repository from a wrong version.](#exercise-2)
 - [Apply a values file while overriding only replicaCount. Verify the effective value.](#exercise-3)
@@ -15,6 +17,8 @@
 - [Replace a specific scalar using a JSON patch in an overlay.](#exercise-11)
 
 ## Exercise 1
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-1)
 
 **Install a local chart as release demo in dev and locate it across namespaces.**
 
@@ -34,13 +38,23 @@ helm list -A
 <details>
 <summary>Related notes</summary>
 
-[C018](../cards-01.md#card-18) · [C805](../cards-44.md#card-1) · [C806](../cards-44.md#card-2) · [C807](../cards-44.md#card-3) · [C808](../cards-44.md#card-4) · [C809](../cards-44.md#card-5) · [C822](../cards-44.md#card-18) · [PDF 00 · p. 151](../source-00-3.md#page-151) · [PDF 00 · p. 705](../source-00-11.md#page-705) · [PDF 00 · p. 706](../source-00-11.md#page-706) · [PDF 00 · p. 707](../source-00-11.md#page-707)
+- [C018 · HELM](../cards-01.md#card-18)
+- [C805 · HELM = KUBERNETES PACKAGE MANAGER](../cards-44.md#card-1)
+- [C806 · CHART = TEMPLATE PACKAGE](../cards-44.md#card-2)
+- [C807 · RELEASE = INSTALLED CHART](../cards-44.md#card-3)
+- [C808 · THE MOST IMPORTANT HELM COMMAND](../cards-44.md#card-4)
+- [C809 · FAST HELM INSTALL](../cards-44.md#card-5)
+- [C822 · NAMESPACE ISSUES](../cards-44.md#card-18)
+
+[PDF 00 · p. 151](../source-00-3.md#page-151) · [PDF 00 · p. 705](../source-00-11.md#page-705) · [PDF 00 · p. 706](../source-00-11.md#page-706) · [PDF 00 · p. 707](../source-00-11.md#page-707)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 2
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-2)
 
 **A chart cannot be found. Separate a missing repository from a wrong version.**
 
@@ -60,13 +74,18 @@ helm search repo demo --versions
 <details>
 <summary>Related notes</summary>
 
-[C820](../cards-44.md#card-16) · [C821](../cards-44.md#card-17) · [PDF 00 · p. 713](../source-00-11.md#page-713) · [PDF 00 · p. 714](../source-00-11.md#page-714)
+- [C820 · HELM REPOS](../cards-44.md#card-16)
+- [C821 · CHART NOT FOUND ERRORS](../cards-44.md#card-17)
+
+[PDF 00 · p. 713](../source-00-11.md#page-713) · [PDF 00 · p. 714](../source-00-11.md#page-714)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 3
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-3)
 
 **Apply a values file while overriding only replicaCount. Verify the effective value.**
 
@@ -86,13 +105,21 @@ kubectl -n dev get deploy
 <details>
 <summary>Related notes</summary>
 
-[C087](../cards-05.md#card-3) · [C812](../cards-44.md#card-8) · [C815](../cards-44.md#card-11) · [C816](../cards-44.md#card-12) · [C817](../cards-44.md#card-13) · [PDF 00 · p. 228](../source-00-4.md#page-228) · [PDF 00 · p. 709](../source-00-11.md#page-709) · [PDF 00 · p. 710](../source-00-11.md#page-710) · [PDF 00 · p. 711](../source-00-11.md#page-711)
+- [C087 · HELM QUESTIONS](../cards-05.md#card-3)
+- [C812 · HELM UPGRADE](../cards-44.md#card-8)
+- [C815 · VALUES FILES](../cards-44.md#card-11)
+- [C816 · --set SPEED HACK](../cards-44.md#card-12)
+- [C817 · VERIFYING VALUES APPLIED](../cards-44.md#card-13)
+
+[PDF 00 · p. 228](../source-00-4.md#page-228) · [PDF 00 · p. 709](../source-00-11.md#page-709) · [PDF 00 · p. 710](../source-00-11.md#page-710) · [PDF 00 · p. 711](../source-00-11.md#page-711)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 4
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-4)
 
 **Recover a Helm release using a known working revision.**
 
@@ -112,13 +139,18 @@ helm status demo -n dev
 <details>
 <summary>Related notes</summary>
 
-[C813](../cards-44.md#card-9) · [C814](../cards-44.md#card-10) · [PDF 00 · p. 228](../source-00-4.md#page-228) · [PDF 00 · p. 705](../source-00-11.md#page-705) · [PDF 00 · p. 709](../source-00-11.md#page-709) · [PDF 00 · p. 710](../source-00-11.md#page-710)
+- [C813 · HELM ROLLBACK](../cards-44.md#card-9)
+- [C814 · HELM HISTORY](../cards-44.md#card-10)
+
+[PDF 00 · p. 228](../source-00-4.md#page-228) · [PDF 00 · p. 705](../source-00-11.md#page-705) · [PDF 00 · p. 709](../source-00-11.md#page-709) · [PDF 00 · p. 710](../source-00-11.md#page-710)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 5
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-5)
 
 **Helm reports deployed but the app is unavailable. Find the failing layer.**
 
@@ -138,13 +170,23 @@ kubectl -n dev get events --sort-by=.metadata.creationTimestamp
 <details>
 <summary>Related notes</summary>
 
-[C156](../cards-08.md#card-12) · [C810](../cards-44.md#card-6) · [C811](../cards-44.md#card-7) · [C818](../cards-44.md#card-14) · [C819](../cards-44.md#card-15) · [C823](../cards-44.md#card-19) · [C824](../cards-44.md#card-20) · [PDF 00 · p. 276](../source-00-5.md#page-276) · [PDF 00 · p. 708](../source-00-11.md#page-708) · [PDF 00 · p. 712](../source-00-11.md#page-712) · [PDF 00 · p. 714](../source-00-11.md#page-714)
+- [C156 · THE “HELM ISSUE” REFLEX](../cards-08.md#card-12)
+- [C810 · VERIFY HELM RESOURCES](../cards-44.md#card-6)
+- [C811 · HELM STATUS](../cards-44.md#card-7)
+- [C818 · HELM DEBUG FLOW](../cards-44.md#card-14)
+- [C819 · HELM FAILURES ARE USUALLY NORMAL K8S FAILURES](../cards-44.md#card-15)
+- [C823 · FASTEST HELM TROUBLESHOOTING MINDSET](../cards-44.md#card-19)
+- [C824 · THE BIGGEST HELM SECRET](../cards-44.md#card-20)
+
+[PDF 00 · p. 276](../source-00-5.md#page-276) · [PDF 00 · p. 708](../source-00-11.md#page-708) · [PDF 00 · p. 712](../source-00-11.md#page-712) · [PDF 00 · p. 714](../source-00-11.md#page-714)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 6
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-6)
 
 **Design two environments sharing a base without copying the Deployment.**
 
@@ -164,13 +206,21 @@ namePrefix: dev-
 <details>
 <summary>Related notes</summary>
 
-[C825](../cards-45.md#card-1) · [C826](../cards-45.md#card-2) · [C827](../cards-45.md#card-3) · [C830](../cards-45.md#card-6) · [C841](../cards-45.md#card-17) · [PDF 00 · p. 716](../source-00-12.md#page-716) · [PDF 00 · p. 717](../source-00-12.md#page-717) · [PDF 00 · p. 718](../source-00-12.md#page-718) · [PDF 00 · p. 723](../source-00-12.md#page-723)
+- [C825 · KUSTOMIZE = YAML CUSTOMIZATION](../cards-45.md#card-1)
+- [C826 · BASE VS OVERLAY](../cards-45.md#card-2)
+- [C827 · THE MOST IMPORTANT FILE](../cards-45.md#card-3)
+- [C830 · COMMON KUSTOMIZE STRUCTURE](../cards-45.md#card-6)
+- [C841 · KUSTOMIZE VS HELM](../cards-45.md#card-17)
+
+[PDF 00 · p. 716](../source-00-12.md#page-716) · [PDF 00 · p. 717](../source-00-12.md#page-717) · [PDF 00 · p. 718](../source-00-12.md#page-718) · [PDF 00 · p. 723](../source-00-12.md#page-723)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 7
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-7)
 
 **An overlay appears to have no effect. Preview the intended directory and apply only its rendered output.**
 
@@ -190,13 +240,24 @@ kubectl apply -k overlays/dev
 <details>
 <summary>Related notes</summary>
 
-[C828](../cards-45.md#card-4) · [C829](../cards-45.md#card-5) · [C837](../cards-45.md#card-13) · [C838](../cards-45.md#card-14) · [C839](../cards-45.md#card-15) · [C842](../cards-45.md#card-18) · [C843](../cards-45.md#card-19) · [C844](../cards-45.md#card-20) · [PDF 00 · p. 717](../source-00-12.md#page-717) · [PDF 00 · p. 718](../source-00-12.md#page-718) · [PDF 00 · p. 721](../source-00-12.md#page-721) · [PDF 00 · p. 722](../source-00-12.md#page-722)
+- [C828 · PREVIEW BEFORE APPLYING](../cards-45.md#card-4)
+- [C829 · APPLY KUSTOMIZE](../cards-45.md#card-5)
+- [C837 · KUSTOMIZE DEBUG FLOW](../cards-45.md#card-13)
+- [C838 · BIGGEST KUSTOMIZE TRAP](../cards-45.md#card-14)
+- [C839 · OVERLAY DEBUGGING](../cards-45.md#card-15)
+- [C842 · FASTEST KUSTOMIZE TROUBLESHOOTING MINDSET](../cards-45.md#card-18)
+- [C843 · MOST COMMON KUSTOMIZE EXAM TRAPS](../cards-45.md#card-19)
+- [C844 · THE BIGGEST KUSTOMIZE SECRET](../cards-45.md#card-20)
+
+[PDF 00 · p. 717](../source-00-12.md#page-717) · [PDF 00 · p. 718](../source-00-12.md#page-718) · [PDF 00 · p. 721](../source-00-12.md#page-721) · [PDF 00 · p. 722](../source-00-12.md#page-722)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 8
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-8)
 
 **Change nginx’s image tag and set two replicas in an overlay.**
 
@@ -219,13 +280,18 @@ replicas:
 <details>
 <summary>Related notes</summary>
 
-[C831](../cards-45.md#card-7) · [C832](../cards-45.md#card-8) · [PDF 00 · p. 126](../source-00-2.md#page-126) · [PDF 00 · p. 719](../source-00-12.md#page-719) · [PDF 07 · p. 15](../source-07.md#page-15)
+- [C831 · IMAGE OVERRIDES](../cards-45.md#card-7)
+- [C832 · REPLICA OVERRIDES](../cards-45.md#card-8)
+
+[PDF 00 · p. 126](../source-00-2.md#page-126) · [PDF 00 · p. 719](../source-00-12.md#page-719) · [PDF 07 · p. 15](../source-07.md#page-15)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 9
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-9)
 
 **Add a team label without rewriting existing selectors.**
 
@@ -246,13 +312,18 @@ labels:
 <details>
 <summary>Related notes</summary>
 
-[C833](../cards-45.md#card-9) · [C840](../cards-45.md#card-16) · [PDF 00 · p. 720](../source-00-12.md#page-720) · [PDF 00 · p. 723](../source-00-12.md#page-723) · [PDF 13 · p. 9](../source-13.md#page-9)
+- [C833 · COMMONLABELS](../cards-45.md#card-9)
+- [C840 · LABEL SELECTOR SIDE EFFECTS](../cards-45.md#card-16)
+
+[PDF 00 · p. 720](../source-00-12.md#page-720) · [PDF 00 · p. 723](../source-00-12.md#page-723) · [PDF 13 · p. 9](../source-13.md#page-9)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 10
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-10)
 
 **Patch one container by name without replacing a sibling container.**
 
@@ -278,13 +349,18 @@ spec:
 <details>
 <summary>Related notes</summary>
 
-[C834](../cards-45.md#card-10) · [C835](../cards-45.md#card-11) · [PDF 00 · p. 6](../source-00-1.md#page-6) · [PDF 00 · p. 720](../source-00-12.md#page-720) · [PDF 00 · p. 721](../source-00-12.md#page-721) · [PDF 13 · p. 5](../source-13.md#page-5)
+- [C834 · PATCHES ARE THE CORE POWER](../cards-45.md#card-10)
+- [C835 · STRATEGIC MERGE PATCH](../cards-45.md#card-11)
+
+[PDF 00 · p. 6](../source-00-1.md#page-6) · [PDF 00 · p. 720](../source-00-12.md#page-720) · [PDF 00 · p. 721](../source-00-12.md#page-721) · [PDF 13 · p. 5](../source-13.md#page-5)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
 ## Exercise 11
+
+[Practice this card](https://mohamedalighouma.github.io/ckad/cards/#packaging-11)
 
 **Replace a specific scalar using a JSON patch in an overlay.**
 
@@ -307,10 +383,12 @@ patches:
 <details>
 <summary>Related notes</summary>
 
-[C836](../cards-45.md#card-12) · [PDF 00 · p. 721](../source-00-12.md#page-721)
+- [C836 · JSON PATCH](../cards-45.md#card-12)
+
+[PDF 00 · p. 721](../source-00-12.md#page-721)
 
 </details>
 
 [Back to questions](#helm-and-kustomize)
 
-[Next topic →](workflow.md)
+[Choose another topic](../patterns.md)
