@@ -1,6 +1,6 @@
 let group='All',query='',saved=JSON.parse(localStorage.orbitStars||'[]')
 function library(){
- main.innerHTML='<section style="grid-column:1/-1;min-width:0"><small>STUDY LIBRARY / 20 FILES</small><h1>What do you need?</h1><div class=row><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/practice.md">16 exercises ↗</a><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/patterns.md">944 revision cards ↗</a><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/README.md">Markdown index ↗</a></div><input type=search aria-label="Search documents" placeholder="Search pages, e.g. CrashLoopBackOff" id=lookup><div class=row id=filters></div><p id=matches role=status></p><div class=grid id=shelf></div></section>'
+ main.innerHTML='<section style="grid-column:1/-1;min-width:0"><small>STUDY LIBRARY / 20 FILES</small><h1>What do you need?</h1><div class=row><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/practice.md">162 exercises ↗</a><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/patterns.md">944 revision cards ↗</a><a href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/README.md">Markdown index ↗</a></div><input type=search aria-label="Search documents" placeholder="Search pages, e.g. CrashLoopBackOff" id=lookup><div class=row id=filters></div><p id=matches role=status></p><div class=grid id=shelf></div></section>'
  lookup.value=query;lookup.oninput=()=>{query=lookup.value;paint()};paint()
 }
 function paint(){
@@ -26,6 +26,7 @@ function paint(){
  }
  if(hits.length&&d.pages)card.innerHTML+='<p>Matching pages</p><div class=row>'+hits.slice(0,6).map(p=>'<a target=_blank href="'+(id===0?'docs/part'+Math.ceil(p/130)+'.pdf#page='+((p-1)%130+1):url+'#page='+p)+'">'+p+'</a>').join('')+'</div>'
  if(d.pages)card.querySelectorAll('.row')[1].insertAdjacentHTML('afterbegin','<a target=_blank rel=noopener href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/source-'+String(id).padStart(2,'0')+'.md">Read Markdown ↗</a>')
+ if(d.pages)card.querySelectorAll('.row')[1].insertAdjacentHTML('beforeend','<a target=_blank rel=noopener href="https://github.com/mohamedalighouma/mohamedalighouma.github.io/blob/main/ckad/notes/exercises/pages-'+String(id).padStart(2,'0')+'.md">Find exercises ↗</a>')
  const star=card.querySelector('button')
  star.onclick=()=>{saved=saved.includes(id)?saved.filter(v=>v!==id):[...saved,id];localStorage.orbitStars=JSON.stringify(saved);if(group==='★ Saved')paint();else{star.textContent=saved.includes(id)?'★':'☆';star.setAttribute('aria-pressed',saved.includes(id));if(!document.body.classList.contains('quiet'))star.animate([{transform:'scale(1.5) rotate(25deg)'},{transform:'scale(1)'}],300)}}
  shelf.append(card)}

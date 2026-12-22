@@ -1,6 +1,6 @@
 # CKAD study notes
 
-[Practice exercises](practice.md) · [944 revision cards](patterns.md) · [Orbit Lab](https://mohamedalighouma.github.io/ckad/#library)
+[162 practice exercises](practice.md) · [944 revision cards](patterns.md) · [Orbit Lab](https://mohamedalighouma.github.io/ckad/#library)
 
 Try a task first. Expand **Show solution** to compare commands and check the result. Use a disposable namespace in a practice cluster.
 

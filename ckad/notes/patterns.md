@@ -2,6 +2,8 @@
 
 # Revision cards
 
+[Practice by topic](practice.md) · [Find the exercise for a card](exercises/cards.md)
+
 944 entries from the 275-page collection. The source starts at 0, repeats 22–24 and skips 201–220, 601–620 and 681–700. Original claims and estimates are preserved for reference.
 
 - [Exam priorities](cards-01.md) · 21 cards
