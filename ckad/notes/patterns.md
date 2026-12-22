@@ -1,10 +1,10 @@
 # CKAD revision cards
 
-[Start a five-card session](https://mohamedalighouma.github.io/ckad/cards/) · [Find a card by ID](exercises/cards.md) · [PDF page finder](exercises/pages.md)
+[Start a three-card session](https://mohamedalighouma.github.io/ckad/cards/) · [Find a card by ID](exercises/cards.md) · [PDF page finder](exercises/pages.md)
 
 **162 questions · 15 topics · 944 source cards**  
 
-Pick a topic, try the question and open **Show solution**. Repeated notes sit under the same question. The interactive deck saves review dates and bookmarks in your browser.
+Pick a topic, try the question and open **Show solution** on GitHub or **Show answer** in the deck. Repeated notes sit under the same question. The interactive deck saves review dates and bookmarks in your browser.
 
 ## Start here
 
