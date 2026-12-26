@@ -24,6 +24,7 @@ header{background:var(--ink);color:white}
 .between,.bar{justify-content:space-between}
 .bar{max-width:1140px;margin:auto;padding:12px 26px;gap:6px}
 .brand{font-size:1.18rem;letter-spacing:-.7px;font-weight:760;display:flex;gap:11px;align-items:center}
+.credit{display:block;color:#a6e5d9;letter-spacing:0;font-size:.81rem;font-weight:550;line-height:1.45}
 nav{display:flex;gap:6px}
 nav button{background:transparent;border:0;border-bottom:3px solid transparent;color:#d9e8ef;border-radius:0;padding:10px 12px}
 nav button[aria-current=page]{border-bottom-color:var(--orange);color:white}
@@ -88,12 +89,12 @@ select{flex:1 1 200px;width:100%}.lessonlink{gap:8px;padding:12px 5px}.lessonlin
 .note{padding:12px}.code .row{padding:7px 8px 7px 11px}.eyebrow{font-size:.74rem;letter-spacing:.06em}
 }
 @media(max-width:415px){nav button{padding-inline:3px;font-size:.78rem}nav{gap:0;flex-wrap:wrap}.check{flex-wrap:wrap}.stage{padding:15px}.timer button{padding-inline:9px}}
-@media print{header,button,.timer,.taskgrid,footer,.filters,#toast{display:none!important}.stage{border:0;padding:0;box-shadow:none}body,pre{background:white;color:black}.code{break-inside:avoid}main{padding:0}}
+@media print{header{background:white;color:black}.credit{color:black}.bar{padding:0 0 16px}.brand svg,nav,button,.timer,.taskgrid,footer,.filters,#toast{display:none!important}.stage{border:0;padding:0;box-shadow:none}body,pre{background:white;color:black}.code{break-inside:avoid}main{padding:0}}
 </style></head>
 <body>
 <header><div class="bar"><div class="brand">
 <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><path d="M3 8Q10 5 17 10V30Q10 25 3 28Z" fill="#6edbc3"/><path d="M20 10Q27 5 34 8V28Q27 25 20 30Z" fill="#fffdf5"/><path d="M25 5h5v13l-2.5-2-2.5 2Z" fill="#f29b55"/></svg>
-CKAD in Practice</div>
+<div>CKAD in Practice<small class="credit">Mohamed Ali Ghouma · DevOps Engineer</small></div></div>
 <nav aria-label="Study sections"><button data-go="start">Start</button><button data-go="lessons">Lessons</button><button data-go="mock">Mock</button><button data-go="commands">Commands</button><button data-go="fix">Debug</button></nav>
 </div></header>
 <main id="main" tabindex="-1"><noscript>Open this file in a browser with JavaScript enabled, or use the PDF for the complete practice guide.</noscript></main>
@@ -154,7 +155,7 @@ function quickCard(){
  <details><summary>Show the first move</summary><div><p>${esc(answer)}</p>${btn('lesson','Try lesson '+nn(lessonId),'plain',`data-n="${lessonId}"`)}</div></details>
  <div class="row between">${btn('cardback','← Previous','',cardNo===0?'disabled':'')}${btn('cardnext',cardNo===D.recall.length-1?'Back to the first prompt':'Next prompt →','primary')}</div>`
 }
-function start(){return `<div class="row between"><div class="eyebrow">Study companion &nbsp; / &nbsp; Mohamed Ali Ghouma · DevOps Engineer</div>${done()+retries()>0?btn("resume","Resume lesson "+nn(st.lid)+" →","plain"):""}</div>
+function start(){return `<div class="row between"><div class="eyebrow">Study companion</div>${done()+retries()>0?btn("resume","Resume lesson "+nn(st.lid)+" →","plain"):""}</div>
 <h1>${esc(D.warm.title)}</h1>
 <p class="muted">Practice only. Run these steps yourself on a disposable cluster. Stop if a setup command fails.</p>
 <details><summary>No cluster handy? Try a 30-second recall prompt</summary><div id="recall">${quickCard()}</div></details>
