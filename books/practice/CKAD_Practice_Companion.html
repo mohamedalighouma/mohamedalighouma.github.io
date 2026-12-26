@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>CKAD in Practice · Mohamed Ali Ghouma</title>
+<title>CKAD in Practice · Mohamed Ali Ghouma · DevOps Engineer</title>
 <style>
 :root{--ink:#10273e;--muted:#4b6173;--green:#006d65;--pale:#e1f3eb;--line:#cbd9d7;--wash:#fbf9f2;--orange:#f29b55;--rust:#924319}
 *{box-sizing:border-box}
@@ -154,7 +154,7 @@ function quickCard(){
  <details><summary>Show the first move</summary><div><p>${esc(answer)}</p>${btn('lesson','Try lesson '+nn(lessonId),'plain',`data-n="${lessonId}"`)}</div></details>
  <div class="row between">${btn('cardback','← Previous','',cardNo===0?'disabled':'')}${btn('cardnext',cardNo===D.recall.length-1?'Back to the first prompt':'Next prompt →','primary')}</div>`
 }
-function start(){return `<div class="row between"><div class="eyebrow">Study companion &nbsp; / &nbsp; Mohamed Ali Ghouma</div>${done()+retries()>0?btn("resume","Resume lesson "+nn(st.lid)+" →","plain"):""}</div>
+function start(){return `<div class="row between"><div class="eyebrow">Study companion &nbsp; / &nbsp; Mohamed Ali Ghouma · DevOps Engineer</div>${done()+retries()>0?btn("resume","Resume lesson "+nn(st.lid)+" →","plain"):""}</div>
 <h1>${esc(D.warm.title)}</h1>
 <p class="muted">Practice only. Run these steps yourself on a disposable cluster. Stop if a setup command fails.</p>
 <details><summary>No cluster handy? Try a 30-second recall prompt</summary><div id="recall">${quickCard()}</div></details>
