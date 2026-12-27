@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#10273a"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://mohamedalighouma.github.io/academy/">
 <meta property="og:type" content="website"><meta property="og:title" content="Kubernetes Academy 2027"><meta property="og:description" content="A full year of practical Kubernetes and DevOps learning, by Mohamed Ali Ghouma.">
-<link rel="stylesheet" href="academy.css?v=20261227-b43b2b4"><script src="academy.js?v=20261227-b43b2b4" defer></script>
+<link rel="stylesheet" href="academy.css?v=learning-20261227"><script src="topic-data.js?v=learning-20261227" defer></script><script src="practice.js?v=learning-20261227" defer></script><script src="academy.js?v=learning-20261227" defer></script>
 </head><body>
 <a class="skip" href="#lessons">Skip to lessons</a>
 <header class="topbar"><div class="wrap top-inner">
@@ -33,6 +33,7 @@
 <div class="diagram-explainer"><div class="step-dots" id="step-dots" aria-label="Choose a diagram step"></div><p id="diagram-note" class="diagram-note" aria-live="polite"></p></div>
 </div>
 <div class="lab-controls"><button id="diagram-prev" class="diagram-button" type="button" aria-label="Previous diagram step">←</button><button id="diagram-play" class="play-button" type="button" aria-label="Play infographic">▶ Play</button><button id="diagram-next" class="diagram-button" type="button" aria-label="Next diagram step">→</button><span id="diagram-position" class="diagram-position"></span></div>
+<button id="practice-library" class="topic-library-action" type="button"><strong>Explore all 55 topic labs</strong><span>55 interactive diagrams · quiz &amp; practice →</span></button>
 </section>
 </div></section>
 <section class="wrap overview" aria-label="Academy publication and learning progress">
@@ -53,7 +54,7 @@
 </div>
 </section>
 <section class="wrap lesson-section" id="lessons">
-<div class="section-top"><div><p class="eyebrow dark">Your learning library</p><h2 id="lessons-title">Explore 677 lessons</h2><p id="lesson-description">Search or filter the curriculum, then take it at your own pace.</p></div><a class="channel-link" href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" target="_blank" rel="noopener">YouTube channel ↗</a></div>
+<div class="section-top"><div><p class="eyebrow dark">Your learning library</p><h2 id="lessons-title">Explore 677 lessons</h2><p id="lesson-description">Search or filter the curriculum, then take it at your own pace. Every lesson has topic practice.</p></div><a class="channel-link" href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" target="_blank" rel="noopener">YouTube channel ↗</a></div>
 <div class="focus-banner" id="focus-banner" hidden><div><strong>One lesson. One step.</strong><p id="focus-caption">Use the arrows to move through your current selection.</p></div><button type="button" id="exit-focus" class="text-btn">Exit focus mode</button></div>
 <div class="filter-panel" id="filter-panel">
 <div class="search-wrap"><label for="search">Search lessons</label><input id="search" type="search" placeholder="Try RBAC, Pods, DNS…" autocomplete="off"></div>
@@ -69,5 +70,16 @@
 </section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>Mohamed Ali Ghouma</strong><p>Independent Kubernetes &amp; DevOps educational content.</p></div><div><a href="../en.html">Portfolio</a><a href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" target="_blank" rel="noopener">YouTube</a></div></div></footer>
-<dialog id="player" aria-labelledby="player-title"><div class="player-head"><h2 id="player-title"></h2><button id="close-player" type="button" aria-label="Close video">×</button></div><div id="player-body"></div><a id="player-link" target="_blank" rel="noopener">Open on YouTube ↗</a></dialog>
+<dialog id="player" aria-labelledby="player-title"><div class="player-head"><h2 id="player-title"></h2><button id="close-player" type="button" aria-label="Close video">×</button></div><div id="player-body"></div><div class="player-actions"><a id="player-link" target="_blank" rel="noopener">Open on YouTube ↗</a><button type="button" id="player-practice" class="practice-button">Practice this lesson →</button></div></dialog>
+<dialog id="practice" class="practice-dialog" aria-labelledby="practice-title">
+ <div class="practice-head"><div><p class="practice-kicker">INTERACTIVE TOPIC PRACTICE</p><h2 id="practice-title">Kubernetes topic lab</h2><p id="practice-subtitle"></p></div><button id="close-practice" type="button" aria-label="Close practice">×</button></div>
+ <div class="practice-select"><label for="practice-topic">Concept</label><select id="practice-topic"></select></div>
+ <div class="practice-progress-row"><progress id="practice-progress-bar" max="55" value="0"></progress><span id="practice-progress"></span></div>
+ <div class="practice-tabs" role="group" aria-label="Practice steps"><button id="practice-diagram-tab" type="button" aria-pressed="true">1 · Visualize</button><button id="practice-quiz-tab" type="button" aria-pressed="false">2 · Quiz</button><button id="practice-lab-tab" type="button" aria-pressed="false">3 · Lab</button></div>
+ <section id="practice-diagram-panel" class="practice-panel" aria-label="Interactive concept diagram"><div class="diagram-canvas practice-canvas"><div class="diagram-nodes" id="practice-nodes"></div><p id="practice-note" class="diagram-note" aria-live="polite"></p></div><div class="practice-controls"><button id="practice-prev" type="button" aria-label="Previous practice diagram step">←</button><button id="practice-play" type="button">▶ Play</button><button id="practice-next" type="button" aria-label="Next practice diagram step">→</button><span id="practice-step"></span><button id="practice-motion" type="button">Motion on</button></div></section>
+ <section id="practice-quiz-panel" class="practice-panel" aria-label="Knowledge check" hidden><p class="practice-panel-label">Quick knowledge check</p><h3 id="quiz-question"></h3><div id="quiz-choices" class="quiz-choices"></div><p id="quiz-feedback" aria-live="polite"></p><button id="quiz-reset" type="button" class="text-btn" hidden>Try again</button></section>
+ <section id="practice-lab-panel" class="practice-panel" aria-label="Practical exercise" hidden><p class="practice-panel-label">Hands-on diagnostic exercise · 3–5 min</p><h3 id="lab-task"></h3><p class="lab-safety" id="lab-safety">Use an authorized disposable lab cluster (example namespace: academy-lab), not production. Read-only inspection; replace example names as needed. Check your current context first. These commands do not execute in your browser.</p><button id="lab-reveal" type="button" class="practice-button">Reveal commands &amp; expected observations</button><div id="lab-solution" hidden><pre>kubectl config current-context</pre><pre id="lab-commands"></pre><p><strong>Check your result:</strong> <span id="lab-expected"></span></p><p><a href="https://kubernetes.io/docs/" target="_blank" rel="noopener">Official Kubernetes documentation ↗</a></p></div><label class="lab-check"><input type="checkbox" id="lab-check" disabled> I completed the exercise and checked the observations (self-assessed)</label></section>
+ <div class="practice-foot"><span id="practice-status" role="status">Diagram → Quiz → Lab</span><button id="practice-forward" type="button" class="practice-primary">Try the quiz →</button></div>
+ <p class="practice-local">Practice progress is saved on this browser only. Labs are reusable topic activities; lesson video publication and progress are separate.</p>
+</dialog>
 </body></html>
