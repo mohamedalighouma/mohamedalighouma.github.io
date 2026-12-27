@@ -47,14 +47,16 @@ function validPublic(s,p){
  return p.evidence==='youtube-public'&&/^[A-Za-z0-9_-]{11}$/.test(p.videoId||'')&&p.url==='https://www.youtube.com/watch?v='+p.videoId;
 }
 function status(s){return published.has(s.id)?'released':Date.now()<Date.parse(s.due)?'upcoming':'awaiting'}
+let activePlayerSlot=null;
 function openPlayer(p,s){
  if(!validPublic(s,p)||s.kind==='linkedin')return;
- byId('player-title').textContent=p.title||s.title;const iframe=el('iframe',s.kind==='short'?'short-player':'');
+ activePlayerSlot=s;byId('player-title').textContent=p.title||s.title;const iframe=el('iframe',s.kind==='short'?'short-player':'');
  iframe.src='https://www.youtube-nocookie.com/embed/'+p.videoId+'?rel=0';iframe.title=p.title||s.title;
  iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;
  iframe.referrerPolicy='strict-origin-when-cross-origin';byId('player-body').replaceChildren(iframe);byId('player-link').href=p.url;
  byId('player').showModal();byId('close-player').focus();
 }
+byId('player-practice').addEventListener('click',()=>{const s=activePlayerSlot;byId('player').close();if(s)AcademyPractice.open(s)});
 byId('close-player').addEventListener('click',()=>byId('player').close());byId('player').addEventListener('close',()=>byId('player-body').replaceChildren());
 function paintDiagram(){
  const info=diagramInfo[diagram],nodes=byId('diagram-nodes'),frag=document.createDocumentFragment();
@@ -128,6 +130,7 @@ function card(s){
  }
  body.append(meta,title,tags,foot);
  if(p){const b=el('button','learned-button',learned.has(s.id)?'✓ Learned · undo':'Mark as learned');b.type='button';b.setAttribute('aria-pressed',String(learned.has(s.id)));b.addEventListener('click',()=>toggleLearned(s));body.append(b)}
+ const practice=el('button','practice-button lesson-practice');practice.type='button';const count=AcademyPractice.summary(s);practice.textContent=count===s.topics.length?'✓ Practice completed · revisit':count?'Practice · '+count+'/'+s.topics.length+' topics':'Visualize · quiz · practice →';practice.setAttribute('aria-label','Practice '+s.title);practice.addEventListener('click',()=>AcademyPractice.open(s));body.append(practice);
  item.append(body);return item;
 }
 function render(){
@@ -139,8 +142,9 @@ function render(){
  if(!list.length){const empty=el('div','empty','No lessons match these filters. Try another topic or reset your filters.');frag.append(empty)}
  byId('cards').replaceChildren(frag);
  byId('pagination').hidden=pages===1;byId('prev').disabled=page===1;byId('next').disabled=page===pages;byId('page-label').textContent=(focus?'Lesson ':'Page ')+page+' of '+pages;
- if(focus){const s=list[start];byId('focus-caption').textContent=s?(status(s)==='released'?'Watch or read the lesson, then mark it as learned.':'This lesson is '+(status(s)==='upcoming'?'not yet released.':'awaiting verified publication.')+' You can explore other lessons with the arrows.'):'Reset filters to find another lesson.'}
+ if(focus){const s=list[start];byId('focus-caption').textContent=s?(status(s)==='released'?'Watch the lesson, practice its topics, then mark it as learned.':'This video is '+(status(s)==='upcoming'?'not yet released.':'awaiting verified publication.')+' You can practice the topics now.'):'Reset filters to find another lesson.'}
 }
+document.addEventListener('academy-practice-changed',()=>{if(loaded)render()});
 function change(){page=1;render()}
 function selectKind(k){kind=k;document.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('active',b.dataset.kind===kind);b.setAttribute('aria-pressed',String(b.dataset.kind===kind))})}
 function selectPath(p){activePath=p;document.querySelectorAll('.path-card').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.path===p)))}
