@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kubernetes Academy 2027 | Mohamed Ali Ghouma</title>
-<meta name="description" content="A year of Kubernetes field notes: daily Shorts, weekly tutorials and animated lessons on networking, security, troubleshooting, storage and more.">
+<meta name="description" content="A visual Kubernetes learning academy: interactive diagrams, daily Shorts, weekly tutorials and animated lessons on networking, security, troubleshooting, storage and more.">
 <meta name="theme-color" content="#10273a"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://mohamedalighouma.github.io/academy/">
 <meta property="og:type" content="website"><meta property="og:title" content="Kubernetes Academy 2027"><meta property="og:description" content="A full year of practical Kubernetes and DevOps learning, by Mohamed Ali Ghouma.">
@@ -10,31 +10,56 @@
 </head><body>
 <a class="skip" href="#lessons">Skip to lessons</a>
 <header class="topbar"><div class="wrap top-inner">
-<a class="brand" href="../en.html"><span class="mark" aria-hidden="true">K</span><span>Mohamed Ali Ghouma<small>DevOps &amp; Kubernetes</small></span></a>
-<nav aria-label="Main navigation"><a href="../en.html">Portfolio</a><a href="../books/">Books</a><a href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" target="_blank" rel="noopener">YouTube ↗</a></nav>
+<a class="brand" href="../en.html"><span class="mark" aria-hidden="true">K<span>·</span></span><span>Mohamed Ali Ghouma<small>DevOps &amp; Kubernetes</small></span></a>
+<nav aria-label="Main navigation"><a href="#paths">Learning paths</a><a href="#lessons">Lessons</a><a href="../en.html">Portfolio</a></nav>
+<button id="focus-mode" class="focus-button" type="button" aria-pressed="false"><span class="focus-icon" aria-hidden="true"></span><span id="focus-mode-label">Focus mode</span></button>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
-<div><p class="eyebrow"><span class="green-dot"></span> 2027 learning series</p>
+<div class="hero-copy"><p class="eyebrow"><span class="green-dot"></span> Kubernetes · DevOps · 2027</p>
 <h1>Kubernetes<br><em>Academy</em></h1>
-<p class="intro">Practical field notes, one lesson at a time. Understand how clusters work, diagnose real incidents and build confidence with Kubernetes.</p>
-<div class="hero-actions"><a class="primary" href="#lessons">Explore the lessons <span aria-hidden="true">↓</span></a><a href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" class="secondary" target="_blank" rel="noopener">Visit the channel ↗</a></div>
+<p class="intro">See it. Understand it. Remember it.</p>
+<p class="hero-detail">One clear concept at a time — visual explanations, practical incidents and short lessons for every day of the year.</p>
+<div class="hero-actions"><a class="primary" href="#lessons">Explore the lessons <span aria-hidden="true">↓</span></a><button type="button" class="secondary" id="start-focus">Learn one at a time</button></div>
+<div class="hero-note">Free learning resources · English · Self-paced</div>
 </div>
-<aside class="hero-panel" aria-label="Academy publication progress">
-<div class="panel-top"><span>Full-year curriculum</span><span class="year">2027</span></div>
-<div class="big-number">677<span> lessons planned</span></div>
-<div class="track" role="progressbar" aria-label="Verified released lessons" aria-valuemin="0" aria-valuemax="677" aria-valuenow="0" id="progress"><div id="progress-fill"></div></div>
-<div class="progress-label"><span id="released-total">Checking public releases…</span><span>677 total</span></div>
-<div class="panel-rows"><div><span class="format-icon short">▶</span><span>Daily Shorts</span><b>365</b></div><div><span class="format-icon tutorial">▣</span><span>Weekly tutorials</span><b>52</b></div><div><span class="format-icon linkedin">in</span><span>LinkedIn animations</span><b>260</b></div></div>
-<div id="next-release" class="next-release" aria-live="polite"></div>
-</aside></div></section>
+<section class="visual-lab" aria-labelledby="visual-lab-title">
+<div class="lab-top"><div><p class="lab-kicker">INTERACTIVE INFOGRAPHICS</p><h2 id="visual-lab-title">Learn by seeing</h2></div><button id="motion-toggle" class="motion-button" aria-pressed="false" type="button" title="Turn motion off">Motion on</button></div>
+<div id="diagram-tabs" class="diagram-tabs" role="group" aria-label="Choose Kubernetes infographic">
+<button type="button" data-diagram="traffic" aria-pressed="true" class="diagram-tab active">Traffic flow</button><button type="button" data-diagram="probes" aria-pressed="false" class="diagram-tab">Health probes</button><button type="button" data-diagram="rollout" aria-pressed="false" class="diagram-tab">Rollout</button>
+</div>
+<div class="diagram-canvas" id="diagram-canvas" aria-label="Interactive diagram">
+<div id="diagram-nodes" class="diagram-nodes"></div>
+<div class="diagram-explainer"><div class="step-dots" id="step-dots" aria-label="Choose a diagram step"></div><p id="diagram-note" class="diagram-note" aria-live="polite"></p></div>
+</div>
+<div class="lab-controls"><button id="diagram-prev" class="diagram-button" type="button" aria-label="Previous diagram step">←</button><button id="diagram-play" class="play-button" type="button" aria-label="Play infographic">▶ Play</button><button id="diagram-next" class="diagram-button" type="button" aria-label="Next diagram step">→</button><span id="diagram-position" class="diagram-position"></span></div>
+</section>
+</div></section>
+<section class="wrap overview" aria-label="Academy publication and learning progress">
+<div class="overview-grid">
+<article class="overview-card release-card"><div class="overview-header"><span class="overview-label">2027 release progress</span><span class="small-tag">LIVE</span></div><div class="metric"><strong id="released-total">0</strong><span> / 677 released</span></div><div class="track" role="progressbar" aria-label="Verified released lessons" aria-valuemin="0" aria-valuemax="677" aria-valuenow="0" id="progress"><div id="progress-fill"></div></div><div class="progress-label"><span id="sync-info">Verified releases only</span><span>677 planned</span></div></article>
+<article class="overview-card next-card"><div class="overview-header"><span class="overview-label">Next scheduled lesson</span><span class="schedule-icon" aria-hidden="true">◷</span></div><div class="next-release" id="next-release" aria-live="polite">Checking the calendar…</div><button type="button" id="go-next" class="inline-action">View next lesson <span aria-hidden="true">→</span></button></article>
+<article class="overview-card personal-card"><div class="overview-header"><span class="overview-label">Your learning progress</span><span class="schedule-icon" aria-hidden="true">✓</span></div><div class="metric"><strong id="learned-count">0</strong><span id="learned-denom"> lessons learned</span></div><div class="track personal-track" role="progressbar" aria-label="My learned lessons" aria-valuemin="0" aria-valuemax="677" aria-valuenow="0" id="personal-progress"><div id="personal-fill"></div></div><div class="progress-label"><span>Saved on this device</span><span id="personal-percent">0%</span></div></article>
+</div>
+<div class="format-strip" aria-label="Planned formats"><div><span class="format-icon short">▶</span><span>Daily Shorts</span><b>365</b></div><div><span class="format-icon tutorial">▣</span><span>Weekly tutorials</span><b>52</b></div><div><span class="format-icon linkedin">in</span><span>LinkedIn animations</span><b>260</b></div></div>
+</section>
+<section class="wrap paths" id="paths">
+<div class="section-top compact"><div><p class="eyebrow dark">Choose a direction</p><h2>Learning paths</h2></div><p>Jump straight into the concepts you care about.</p></div>
+<div class="path-grid" id="path-grid">
+<button class="path-card network" type="button" data-path="network" aria-pressed="false"><span class="path-illustration network-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="path-info"><strong>Networking</strong><small>Services, DNS, ingress</small><span class="path-count" data-count="network">—</span></span><span class="path-arrow" aria-hidden="true">→</span></button>
+<button class="path-card workload" type="button" data-path="workload" aria-pressed="false"><span class="path-illustration workload-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="path-info"><strong>Workloads</strong><small>Pods, deployments, scaling</small><span class="path-count" data-count="workload">—</span></span><span class="path-arrow" aria-hidden="true">→</span></button>
+<button class="path-card security" type="button" data-path="security" aria-pressed="false"><span class="path-illustration security-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="path-info"><strong>Security</strong><small>RBAC, secrets, policies</small><span class="path-count" data-count="security">—</span></span><span class="path-arrow" aria-hidden="true">→</span></button>
+<button class="path-card operations" type="button" data-path="operations" aria-pressed="false"><span class="path-illustration operations-art" aria-hidden="true"><i></i><i></i><i></i></span><span class="path-info"><strong>Troubleshooting</strong><small>Debugging, incidents, nodes</small><span class="path-count" data-count="operations">—</span></span><span class="path-arrow" aria-hidden="true">→</span></button>
+</div>
+</section>
 <section class="wrap lesson-section" id="lessons">
-<div class="section-top"><div><p class="eyebrow dark">Browse the curriculum</p><h2>Find your next lesson</h2><p>English-language content, released on the original campaign calendar.</p></div><span class="sync-info" id="sync-info">Verified releases only</span></div>
-<div class="filter-panel">
+<div class="section-top"><div><p class="eyebrow dark">Your learning library</p><h2 id="lessons-title">Explore 677 lessons</h2><p id="lesson-description">Search or filter the curriculum, then take it at your own pace.</p></div><a class="channel-link" href="https://www.youtube.com/channel/UC-qaO2xVa5OF-caqvBsIptg" target="_blank" rel="noopener">YouTube channel ↗</a></div>
+<div class="focus-banner" id="focus-banner" hidden><div><strong>One lesson. One step.</strong><p id="focus-caption">Use the arrows to move through your current selection.</p></div><button type="button" id="exit-focus" class="text-btn">Exit focus mode</button></div>
+<div class="filter-panel" id="filter-panel">
 <div class="search-wrap"><label for="search">Search lessons</label><input id="search" type="search" placeholder="Try RBAC, Pods, DNS…" autocomplete="off"></div>
 <div><label for="topic">Topic</label><select id="topic"><option value="">All topics</option></select></div>
 <div><label for="month">Month</label><select id="month"><option value="">All months</option></select></div>
-<div><label for="visibility">Availability</label><select id="visibility"><option value="">All lessons</option><option value="released">Available now</option><option value="upcoming">Upcoming</option><option value="awaiting">Awaiting release</option></select></div>
+<div><label for="visibility">Availability</label><select id="visibility"><option value="">All lessons</option><option value="released">Available now</option><option value="not-learned">Available · not learned</option><option value="upcoming">Upcoming</option><option value="awaiting">Awaiting release</option></select></div>
 </div>
 <div class="tab-row" role="group" aria-label="Lesson format"><button class="tab active" data-kind="" aria-pressed="true">All lessons</button><button class="tab" data-kind="short" aria-pressed="false">Shorts</button><button class="tab" data-kind="tutorial" aria-pressed="false">Tutorials</button><button class="tab" data-kind="linkedin" aria-pressed="false">LinkedIn</button></div>
 <div class="results-bar"><p id="results" role="status">Loading curriculum…</p><button id="reset" class="text-btn" type="button">Reset filters</button></div>
