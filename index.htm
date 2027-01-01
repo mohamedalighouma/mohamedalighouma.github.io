@@ -99,6 +99,15 @@ a:focus-visible,summary:focus-visible{outline:3px solid #00846f;outline-offset:4
 #local-ai-platform small,#local-ai-platform a{color:#69e8d6;font-weight:700}
 #local-ai-platform small{letter-spacing:.1em;text-transform:uppercase}
 #local-ai-platform a{text-decoration:underline;text-underline-offset:4px}
+
+#local-ai-platform>div{min-width:0}
+#local-ai-platform .lap-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:18px}
+#local-ai-platform .lap-stats,#local-ai-platform details{grid-column:1/-1}
+#local-ai-platform .lap-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px;border-top:1px solid #42536a;padding-top:20px;color:#d2dfef;line-height:1.55}
+#local-ai-platform .lap-stats span{display:block;color:#69e8d6;font-weight:700;font-size:26px;margin-bottom:4px}
+#local-ai-platform summary{cursor:pointer;color:white;font-size:17px;font-weight:700}
+#local-ai-platform ol{padding:0;list-style:none}
+#local-ai-platform li{display:grid;grid-template-columns:65px 1fr;color:#d2dfef;padding:10px 0;border-top:1px solid #42536a;line-height:1.5}
 #local-ai-platform img{display:block;width:100%;height:auto}
 </style>
 </head>
@@ -111,9 +120,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid #00846f;outline-offset:4
 <div class="actions"><a class="btn primary" href="files/Mohamed-Ali-Ghouma-CV.pdf" download>Télécharger le CV ↓</a><a class="btn" href="#documents">Dossier et présentation</a><a class="btn" href="mailto:ghouma.mohamed.ali@gmail.com">Me contacter ↗</a></div>
 </div><figure><img src="images/mohamed-ghouma.jpg" alt="Mohamed Ali Ghouma"><i>Kubernetes</i><i>AWS</i><i>GitOps</i><i>CI/CD</i></figure></div></header>
 <section id="local-ai-platform" aria-labelledby="lap-title">
-<div><small>Projet à la une</small><h2 id="lap-title">Local AI Platform</h2>
-<p>J’ai conçu une chaîne de production vidéo sous Docker. Avec Ollama, le modèle Qwen3 a vérifié en local 260 publications techniques à partir de leur documentation de référence. Avant chaque programmation, les scripts Python contrôlent l’empreinte SHA-256 de la vidéo et consultent un registre SQLite pour éviter les doublons.</p><a href="https://github.com/mohamedalighouma/local-ai-platform">Voir le code sur GitHub ↗</a></div>
-<a href="assets/local-ai-platform.svg"><img src="assets/local-ai-platform.svg" width="1120" height="550" loading="lazy" alt="Architecture de production, de contrôle et de publication"></a>
+<div><small>Projet à la une · DevOps &amp; IA</small>
+<h2 id="lap-title">Local AI Platform &amp; Motion Studio</h2>
+<p>Sur un seul poste Windows, j’ai fait évoluer Motion Studio en huit versions, du premier film bilingue à une chaîne de production capable de reprendre un rendu interrompu et de vérifier chaque fichier avant publication.</p><p>Docker isole les traitements Python et Node.js. J’ai utilisé n8n pour planifier les publications, SQLite pour éviter les doublons et GitHub Actions pour exécuter 112 tests.</p></div>
+<div><a href="assets/local-ai-platform.svg"><img src="assets/local-ai-platform.svg" width="1120" height="550" loading="lazy" alt="Architecture de production, de contrôle et de publication"></a><div class="lap-links"><a href="https://github.com/mohamedalighouma/local-ai-platform">Voir sur GitHub ↗</a><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/docs/multilingual-production">Bilan de production ↗</a></div></div>
+<div class="lap-stats"><div><span>800 exports</span>200 tutoriels de cinq minutes en anglais et en français, chacun en deux formats</div><div><span>15 heures</span>15 éditions anglaises et 15 éditions arabes de 30 minutes chacune</div><div><span>260 publications</span>Contenus techniques vérifiés à partir de la documentation par Qwen3 en local via Ollama</div></div>
+<details><summary>Découvrir les huit versions · V3–V6.0</summary><ol><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v3">V3</a> Synchronisation des voix et des sous-titres anglais et français sur une même chronologie.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v4">V4</a> Création d’une leçon animée à partir d’un test local de routage HTTP.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v4.3">V4.3</a> Reprise du rendu par chapitre après interruption sur une série de dix films.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v4.5.1">V4.5.1</a> Amélioration du rythme de la narration et de la mise en page.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v4.6">V4.6</a> Synchronisation du générique, des schémas et des quiz.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v4.7">V4.7</a> Ajout d’un atelier de diagnostic interactif avec relecture des résultats du terminal.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v5.0">V5.0</a> Adaptation des visuels en français et automatisation des exports paysage et portrait.</li><li><a href="https://github.com/mohamedalighouma/local-ai-platform/tree/main/versions/v6.0">V6.0</a> Orchestration des épisodes en anglais et en arabe avec les voix de Piper et Supertonic 3.</li></ol></details>
 </section>
 <section class="band" id="missions"><div class="projects"><h2>Missions sélectionnées</h2><div class="grid">
 <a class="project" href="#job1"><em>5 clusters RKE2 <strong>↘</strong></em><h3>GE Vernova · GridOS</h3><p>J’ai construit la plateforme miroir de plus de 150 services que le client doit reproduire au Canada.</p><span>Kubernetes / Helm / Argo CD</span></a><a class="project" href="#job2"><em>DevOps Engineer <strong>↘</strong></em><h3>Capgemini · Air France</h3><p>J’ai amélioré l’infrastructure AWS et les chaînes CI/CD pour une application de maintenance aéronautique qui utilise le Big Data et le machine learning.</p><span>Amazon EKS / Terraform / CI/CD</span></a><a class="project" href="#job3"><em>5 produits web <strong>↘</strong></em><h3>Focus Corporation</h3><p>Premier ingénieur DevOps de Focus, j’ai créé la chaîne de livraison commune à quatre environnements.</p><span>Jenkins / Ansible / Kubernetes</span></a></div></div></section>
